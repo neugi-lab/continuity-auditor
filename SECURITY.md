@@ -6,9 +6,11 @@
   request. Send only data you are allowed to send.
 - The API key is read from the `SUBQ_API_KEY` environment variable.
   It is never printed, stored, or committed by this code.
-- Secret-pattern scanning and redaction reduce accidental exposure,
-  but they are a safety net, not a guarantee. Review sensitive
-  corpora before a live run.
+- Before a live run, a local secret-pattern scan checks the corpus
+  for credential-shaped strings and refuses to send on any hit
+  (file:line + pattern name only, never the value; `--allow-secrets`
+  overrides for known false positives). It is a safety net, not a
+  guarantee. Review sensitive corpora before a live run.
 
 ## Reporting a vulnerability
 

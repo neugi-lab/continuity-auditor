@@ -150,5 +150,48 @@ class TestChampionUpgrades(unittest.TestCase):
         stats={"files":1,"lines":1,"corpus_chars":1,"approx_tokens":0}
         self.assertIn("By kind: none", auditor.render_markdown([],stats,"test"))
 
+class SecretScan(unittest.TestCase):
+    def corpus(self, lines):
+        body = "\n".join(f"L{i}|{ln}" for i, ln in enumerate(lines, 1))
+        return f"\n[[FILE a.md lines={len(lines)}]]\n{body}\n"
+
+    def test_dirty_hits_no_values(self):
+        c = self.corpus([
+            "key is AKIA" + "A" * 16,
+            "token ghp_" + "x" * 24,
+            "api_key = hunter2hunter2",
+            "Authorization: Bearer " + "y" * 20,
+        ])
+        hits = auditor.scan_secrets(c)
+        self.assertEqual(len(hits), 4)
+        self.assertEqual([h["position"] for h in hits],
+                         ["a.md:L1", "a.md:L2", "a.md:L3", "a.md:L4"])
+        self.assertNotIn("hunter2", str(hits))
+
+    def test_more_credential_shapes(self):
+        c = self.corpus([
+            "auth eyJ" + "a" * 12 + "." + "b" * 12 + "." + "c" * 12,
+            "db postgres://user:FakePass123@host/db",
+            "aws_secret_access_key = " + "w" * 20,
+            "slack xoxb-" + "1" * 12 + "-" + "A" * 12,
+            "google AIza" + "A" * 35,
+            "signing_key = " + "ab" * 32,
+            "stripe sk_live_" + "x" * 24,
+        ])
+        hits = auditor.scan_secrets(c)
+        self.assertEqual(len(hits), 7)
+        self.assertNotIn("FakePass123", str(hits))
+
+    def test_clean_no_fp(self):
+        c = self.corpus(["token budget is 1000", "the secret sauce recipe",
+                         "password policy reviewed", "sk- short"])
+        self.assertEqual(auditor.scan_secrets(c), [])
+
+    def test_nonce_delimiter_unpredictable(self):
+        p1, p2 = auditor.build_prompt("X"), auditor.build_prompt("X")
+        self.assertNotEqual(p1, p2)
+        self.assertIn("ARCHIVE START ", p1)
+
+
 if __name__ == "__main__":
     unittest.main()

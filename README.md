@@ -252,6 +252,14 @@ VERIFICATION.md               commands run to verify this package
   counts in results tables are API-reported usage.
 - One request means the whole archive leaves your machine. Send only
   data you are allowed to send.
+- Before `--live`, a local secret scan checks the corpus for
+  credential-shaped strings (private keys, cloud/GitHub/API tokens,
+  bearer tokens, JWTs, URL credentials, assigned secrets) and refuses
+  to send on any hit, reporting only file:line + pattern name, never
+  the value. Override with `--allow-secrets` only for known false
+  positives. The scan is a safety net, not a guarantee: review your
+  corpus before sending. The archive delimiter carries a random
+  per-run nonce so corpus text cannot forge the end marker.
 
 ## Licence
 
@@ -261,7 +269,7 @@ MIT, see [LICENSE](LICENSE). Copyright (c) 2026 NeuGI contributors.
 
 ```mermaid
 flowchart LR
-    A["Archive folder"] --> B["Assemble and redact or scan"]
+    A["Archive folder"] --> B["Assemble and secret-scan"]
     B --> C["One Savant request"]
     C --> D["Quote and position gate"]
     D --> E["Evidence report"]

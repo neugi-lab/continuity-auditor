@@ -26,6 +26,7 @@ import json
 import os
 import pathlib
 import re
+import secrets as _secrets
 import sys
 import urllib.error
 import urllib.request
@@ -46,6 +47,52 @@ SCHEMA = {
 }
 
 API_URL = "https://api.subq.ai/v1/chat/completions"
+
+
+# ---------------------------------------------------------- secret scan
+# Pre-live gate: a corpus is sent to a third-party API in --live mode, so
+# scan for credential-shaped strings first. Hits report file:line and the
+# pattern name only -- the matched value is never printed or stored.
+SECRET_PATTERNS = (
+    ("private-key", re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |PGP )?PRIVATE KEY-----")),
+    ("aws-access-key", re.compile(r"\bAKIA[0-9A-Z]{16}\b")),
+    ("github-token", re.compile(r"\bgh[pousr]_[A-Za-z0-9_]{20,}\b")),
+    ("api-key-sk", re.compile(r"\bsk-[A-Za-z0-9_-]{16,}\b")),
+    ("bearer-token", re.compile(r"(?i)\bbearer\s+[A-Za-z0-9._-]{16,}")),
+    ("jwt", re.compile(
+        r"\beyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\b")),
+    ("url-credentials", re.compile(r"://[^\s/:@]+:[^\s/@]+@")),
+    ("slack-token", re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b")),
+    ("google-api-key", re.compile(r"\bAIza[0-9A-Za-z_-]{30,}\b")),
+    ("stripe-key", re.compile(r"\b[rs]k_(?:live|test)_[A-Za-z0-9]{16,}\b")),
+    ("assigned-secret", re.compile(
+        r"(?i)\b\w*(?:api[_-]?key|access[_-]?token|auth[_-]?token|password"
+        r"|passwd|secret|signing[_-]?key|private[_-]?key)\w*"
+        r"\s*[:=]\s*[\"']?[^\s\"']{8,}")),
+)
+
+
+def scan_secrets(corpus: str) -> list:
+    """Return [{position, pattern}] for credential-shaped lines in corpus.
+
+    Corpus is the ingest() format ([[FILE path]] + L123|line). Bare words
+    like "token budget" do not match: every pattern needs a credential
+    shape or an assignment with a value.
+    """
+    hits, cur = [], None
+    for ln in corpus.splitlines():
+        m = re.match(r"\[\[FILE (.+?) lines=\d+\]\]", ln)
+        if m:
+            cur = m.group(1); continue
+        m = re.match(r"L(\d+)\|(.*)", ln)
+        if not m:
+            continue
+        for name, pat in SECRET_PATTERNS:
+            if pat.search(m.group(2)):
+                hits.append({"position": f"{cur}:L{m.group(1)}",
+                             "pattern": name})
+                break
+    return hits
 
 
 # ---------------------------------------------------------------- ingest
@@ -76,7 +123,10 @@ def ingest(folder: pathlib.Path) -> tuple[str, dict]:
     return corpus, stats
 
 
-def build_prompt(corpus: str) -> str:
+def build_prompt(corpus: str, nonce: str = None) -> str:
+    # Random per-run delimiter: corpus text cannot forge the end marker
+    # it cannot predict (prompt-injection hardening).
+    nonce = nonce or _secrets.token_hex(8)
     return (
         "You are a continuity auditor. The ENTIRE archive follows in one "
         "context, each file marked [[FILE path]] and each line prefixed "
@@ -109,7 +159,7 @@ def build_prompt(corpus: str) -> str:
         "one and nothing still relies on the old one, that is healthy "
         "history, not a finding.\n"
         f"Reply with JSON only, matching this schema: {json.dumps(SCHEMA)}\n"
-        f"--- ARCHIVE START ---\n{corpus}\n--- ARCHIVE END ---"
+        f"--- ARCHIVE START {nonce} ---\n{corpus}\n--- ARCHIVE END {nonce} ---"
     )
 
 
@@ -361,11 +411,24 @@ def main(argv=None) -> int:
     ap.add_argument("--max-tokens", type=int, default=20000)
     ap.add_argument("--out", type=pathlib.Path, default=pathlib.Path("out"),
                     help="output dir for findings.json + report.md/.html")
+    ap.add_argument("--allow-secrets", action="store_true",
+                    help="override the pre-live secret scan gate "
+                         "(only if every hit is a known false positive)")
     ap.add_argument("--write-prompt", action="store_true",
                     help="also write the exact one-shot prompt to out/prompt.txt")
     a = ap.parse_args(argv)
 
     corpus, stats = ingest(a.corpus)
+    hits = scan_secrets(corpus)
+    if hits:
+        print(f"secret-scan: {len(hits)} credential-shaped hit(s):")
+        for h in hits[:50]:
+            print(f"  {h['position']} [{h['pattern']}] (value not shown)")
+        if a.live and not a.allow_secrets:
+            raise SystemExit(
+                "refusing --live: corpus contains credential-shaped "
+                "strings. Remove/redact them, or pass --allow-secrets "
+                "only if every hit is a known false positive.")
     prompt = build_prompt(corpus)
     print(f"files={stats['files']} lines={stats['lines']} "
           f"corpus_chars={stats['corpus_chars']} "
