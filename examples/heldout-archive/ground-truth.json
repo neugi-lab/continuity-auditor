@@ -1,0 +1,54 @@
+{
+  "planted": [
+    {
+      "kind": "contradiction",
+      "position_a": "01-notes.md:L227",
+      "position_b": "03-notes.md:L447"
+    },
+    {
+      "kind": "contradiction",
+      "position_a": "02-notes.md:L227",
+      "position_b": "04-notes.md:L447"
+    },
+    {
+      "kind": "contradiction",
+      "position_a": "03-notes.md:L448",
+      "position_b": "01-notes.md:L448"
+    },
+    {
+      "kind": "contradiction",
+      "position_a": "04-notes.md:L448",
+      "position_b": "02-notes.md:L448"
+    },
+    {
+      "kind": "superseded-decision",
+      "position_a": "01-notes.md:L449",
+      "position_b": "03-notes.md:L669"
+    },
+    {
+      "kind": "superseded-decision",
+      "position_a": "02-notes.md:L449",
+      "position_b": "04-notes.md:L669"
+    },
+    {
+      "kind": "timeline-break",
+      "position_a": "03-notes.md:L670",
+      "position_b": "01-notes.md:L670"
+    },
+    {
+      "kind": "timeline-break",
+      "position_a": "04-notes.md:L670",
+      "position_b": "02-notes.md:L670"
+    },
+    {
+      "kind": "dangling-thread",
+      "position_a": "01-notes.md:L671"
+    },
+    {
+      "kind": "dangling-thread",
+      "position_a": "02-notes.md:L671"
+    }
+  ],
+  "hard_negatives": 8,
+  "synthetic": true
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>One-Shot Continuity Auditor -- report</title>
+<style>
+ body{font-family:system-ui,sans-serif;background:#0f1226;color:#eef;
+      margin:0;padding:32px}
+ h1{font-size:28px;margin:0 0 4px} .sub{color:#aab;margin-bottom:24px}
+ .card{background:#1a1d3a;border:1px solid #34386b;border-radius:14px;
+       padding:18px;margin:0 0 16px}
+ .kind{background:#e8a94b;color:#1a1d3a;font-weight:700;border-radius:999px;
+       padding:2px 12px} .conf{color:#b7a6e3;margin-left:10px}
+ .badge{float:right;font-size:12px} .ok{color:#7ee2a0} .bad{color:#ff8a8a}
+ .pair{display:flex;gap:14px;align-items:stretch;margin-top:14px}
+ .side{flex:1;background:#12142b;border-radius:10px;padding:12px}
+ .pos{color:#e8a94b;font-family:monospace;font-size:13px}
+ blockquote{margin:8px 0 0;line-height:1.45}
+ .vs{align-self:center;color:#b7a6e3;font-weight:700}
+ .why{color:#ccd;line-height:1.5}
+</style></head><body>
+<h1>One-Shot Continuity Auditor</h1>
+<div class="sub">SubQ Savant live (subq-savant-1.4), one request &middot; 4 files &middot;
+3590 lines &middot; 294,773 chars
+(~73,693 tokens) in ONE request &middot;
+10 findings</div>
+
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-notes.md:L448</div>
+      <blockquote>Ledger backup copies are purged after one week.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">03-notes.md:L448</div>
+      <blockquote>Backups of the ledger are kept for thirty days before deletion.</blockquote></div>
+  </div>
+  <p class="why">Two incompatible retention periods are stated for the same ledger backups.</p>
+</article>
+<article class="card">
+  <header><span class="kind">timeline-break</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-notes.md:L670</div>
+      <blockquote>Ticket sales close on 10 May, after the festival has already opened on 3 May.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">03-notes.md:L670</div>
+      <blockquote>The festival opens on 3 May, a week after tickets close on 26 April.</blockquote></div>
+  </div>
+  <p class="why">The ticket close date and the ordering of ticket sales versus the festival opening conflict: 10 May after opening versus 26 April before opening.</p>
+</article>
+<article class="card">
+  <header><span class="kind">timeline-break</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-notes.md:L670</div>
+      <blockquote>Board review is scheduled for 20 March, before the audit deadline of 1 April.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">04-notes.md:L670</div>
+      <blockquote>The audit must finish by 1 April so the board can review it on 5 April.</blockquote></div>
+  </div>
+  <p class="why">The board review date is 20 March in one statement and 5 April in the other, and the audit/review ordering also conflicts.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.92</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-notes.md:L449</div>
+      <blockquote>We store records in SQLite; the migration to Postgres replaces that choice for all new writes.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">03-notes.md:L669</div>
+      <blockquote>The runbook still tells on-call to open the SQLite file when writes fail.</blockquote></div>
+  </div>
+  <p class="why">The Postgres migration explicitly replaces SQLite for new writes, but the runbook still relies on SQLite for failure handling.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.92</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-notes.md:L448</div>
+      <blockquote>Cached pages stay fresh for fifteen minutes in the public tier.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">04-notes.md:L448</div>
+      <blockquote>The public cache holds pages for five minutes.</blockquote></div>
+  </div>
+  <p class="why">The public cache TTL is stated as fifteen minutes in one place and five minutes in another.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.92</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-notes.md:L449</div>
+      <blockquote>Reports go out weekly, and the new cadence replaces weekly with a daily digest.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">04-notes.md:L669</div>
+      <blockquote>The team calendar still blocks Friday for the weekly report nobody replaced there.</blockquote></div>
+  </div>
+  <p class="why">The daily digest explicitly replaces weekly reporting, but the team calendar still relies on the old weekly report schedule.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-notes.md:L227</div>
+      <blockquote>Mira owns the release checklist and signs every production deploy.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">04-notes.md:L447</div>
+      <blockquote>Deploy authority sits with Jonas; he alone signs production releases.</blockquote></div>
+  </div>
+  <p class="why">The same deploy-signing authority is assigned incompatibly: Mira signs every deploy versus Jonas alone signs releases.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.88</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-notes.md:L227</div>
+      <blockquote>The harbour ferry is certified to carry one hundred and twenty passengers on every crossing.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">03-notes.md:L447</div>
+      <blockquote>Safety briefing notes the same harbour ferry may embark at most eighty people.</blockquote></div>
+  </div>
+  <p class="why">Both statements give incompatible passenger limits for the same harbour ferry, with no replacement framing.</p>
+</article>
+<article class="card">
+  <header><span class="kind">dangling-thread</span>
+    <span class="conf">confidence 0.85</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-notes.md:L671</div>
+      <blockquote>Someone still needs to decide who pays for the damaged pier gate; no owner was named.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">01-notes.md:L671</div>
+      <blockquote>Someone still needs to decide who pays for the damaged pier gate; no owner was named.</blockquote></div>
+  </div>
+  <p class="why">An open decision is recorded with no owner, and no later resolution appears anywhere in the archive.</p>
+</article>
+<article class="card">
+  <header><span class="kind">dangling-thread</span>
+    <span class="conf">confidence 0.85</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-notes.md:L671</div>
+      <blockquote>The question of whether night ferries run in winter was left open for the harbour master.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">02-notes.md:L671</div>
+      <blockquote>The question of whether night ferries run in winter was left open for the harbour master.</blockquote></div>
+  </div>
+  <p class="why">The night-ferry winter question is left open; the later winter timetable line answers a bus question, not this one.</p>
+</article>
+</body></html>

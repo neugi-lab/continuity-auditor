@@ -1,0 +1,410 @@
+{
+  "seed": 20261212,
+  "planted": 40,
+  "healthy_supersessions": 4,
+  "total_chars": 4093303,
+  "findings": [
+    {
+      "key": "deploy_window",
+      "kind": "contradiction",
+      "value_a": "02:00",
+      "value_b": "04:30",
+      "position_a": "01-harbour-decisions.md:L80",
+      "line_a": "- [2027-01-01] [ara] deploy_window = 02:00  (agreed in review, current policy)",
+      "position_b": "13-lighthouse-watch.md:L80",
+      "line_b": "- [2027-11-01] [fajar] deploy_window = 04:30  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "ferry_capacity",
+      "kind": "contradiction",
+      "value_a": "120 passengers",
+      "value_b": "80 passengers",
+      "position_a": "02-ferry-operations.md:L92",
+      "line_a": "- [2027-01-02] [bimo] ferry_capacity = 120 passengers  (agreed in review, current policy)",
+      "position_b": "14-cargo-manifest.md:L82",
+      "line_b": "- [2027-11-02] [gita] ferry_capacity = 80 passengers  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "archive_owner",
+      "kind": "contradiction",
+      "value_a": "ara",
+      "value_b": "citra",
+      "position_a": "03-archive-shelving.md:L87",
+      "line_a": "- [2027-01-03] [citra] archive_owner = ara  (agreed in review, current policy)",
+      "position_b": "15-passenger-services.md:L109",
+      "line_b": "- [2027-11-03] [hadi] archive_owner = citra  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "backup_retention_days",
+      "kind": "contradiction",
+      "value_a": "30 days",
+      "value_b": "7 days",
+      "position_a": "04-market-ledger.md:L64",
+      "line_a": "- [2027-01-04] [dimas] backup_retention_days = 30 days  (agreed in review, current policy)",
+      "position_b": "16-weather-station.md:L92",
+      "line_b": "- [2027-11-04] [intan] backup_retention_days = 7 days  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "gate_opens",
+      "kind": "contradiction",
+      "value_a": "dawn",
+      "value_b": "dusk",
+      "position_a": "05-crew-roster.md:L76",
+      "line_a": "- [2027-01-05] [eka] gate_opens = dawn  (agreed in review, current policy)",
+      "position_b": "17-dock-engineering.md:L81",
+      "line_b": "- [2027-11-05] [joko] gate_opens = dusk  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "ticket_price_coins",
+      "kind": "contradiction",
+      "value_a": "15 coins",
+      "value_b": "25 coins",
+      "position_a": "06-maintenance-log.md:L102",
+      "line_a": "- [2027-01-06] [fajar] ticket_price_coins = 15 coins  (agreed in review, current policy)",
+      "position_b": "18-records-office.md:L102",
+      "line_b": "- [2027-11-06] [kirana] ticket_price_coins = 25 coins  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "oncall_lead",
+      "kind": "contradiction",
+      "value_a": "bimo",
+      "value_b": "fajar",
+      "position_a": "07-ticket-office.md:L73",
+      "line_a": "- [2027-01-07] [gita] oncall_lead = bimo  (agreed in review, current policy)",
+      "position_b": "19-night-watch.md:L98",
+      "line_b": "- [2027-11-07] [lukman] oncall_lead = fajar  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "warehouse_bays",
+      "kind": "contradiction",
+      "value_a": "6 bays",
+      "value_b": "9 bays",
+      "position_a": "08-warehouse-notes.md:L98",
+      "line_a": "- [2027-01-08] [hadi] warehouse_bays = 6 bays  (agreed in review, current policy)",
+      "position_b": "20-provision-store.md:L84",
+      "line_b": "- [2027-11-08] [ara] warehouse_bays = 9 bays  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "radio_channel",
+      "kind": "contradiction",
+      "value_a": "channel 7",
+      "value_b": "channel 12",
+      "position_a": "09-radio-room.md:L105",
+      "line_a": "- [2027-01-09] [intan] radio_channel = channel 7  (agreed in review, current policy)",
+      "position_b": "21-signal-tower.md:L69",
+      "line_b": "- [2027-11-09] [bimo] radio_channel = channel 12  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "crew_size",
+      "kind": "contradiction",
+      "value_a": "14 crew",
+      "value_b": "11 crew",
+      "position_a": "10-fuel-depot.md:L99",
+      "line_a": "- [2027-01-10] [joko] crew_size = 14 crew  (agreed in review, current policy)",
+      "position_b": "22-tide-observations.md:L94",
+      "line_b": "- [2027-11-10] [citra] crew_size = 11 crew  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "fuel_reserve_litres",
+      "kind": "contradiction",
+      "value_a": "4000 litres",
+      "value_b": "2500 litres",
+      "position_a": "11-customs-desk.md:L112",
+      "line_a": "- [2027-01-11] [kirana] fuel_reserve_litres = 4000 litres  (agreed in review, current policy)",
+      "position_b": "23-audit-correspondence.md:L110",
+      "line_b": "- [2027-11-11] [dimas] fuel_reserve_litres = 2500 litres  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "inspection_cycle_days",
+      "kind": "contradiction",
+      "value_a": "90 days",
+      "value_b": "45 days",
+      "position_a": "12-festival-planning.md:L85",
+      "line_a": "- [2027-01-12] [lukman] inspection_cycle_days = 90 days  (agreed in review, current policy)",
+      "position_b": "24-year-end-review.md:L109",
+      "line_b": "- [2027-11-12] [eka] inspection_cycle_days = 45 days  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "passenger_limit",
+      "kind": "contradiction",
+      "value_a": "300 people",
+      "value_b": "220 people",
+      "position_a": "01-harbour-decisions.md:L191",
+      "line_a": "- [2027-01-13] [ara] passenger_limit = 300 people  (agreed in review, current policy)",
+      "position_b": "13-lighthouse-watch.md:L174",
+      "line_b": "- [2027-11-13] [fajar] passenger_limit = 220 people  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "night_watch_posts",
+      "kind": "contradiction",
+      "value_a": "4 posts",
+      "value_b": "2 posts",
+      "position_a": "02-ferry-operations.md:L199",
+      "line_a": "- [2027-01-14] [bimo] night_watch_posts = 4 posts  (agreed in review, current policy)",
+      "position_b": "14-cargo-manifest.md:L192",
+      "line_b": "- [2027-11-14] [gita] night_watch_posts = 2 posts  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "cargo_fee_coins",
+      "kind": "contradiction",
+      "value_a": "40 coins",
+      "value_b": "65 coins",
+      "position_a": "03-archive-shelving.md:L163",
+      "line_a": "- [2027-01-15] [citra] cargo_fee_coins = 40 coins  (agreed in review, current policy)",
+      "position_b": "15-passenger-services.md:L179",
+      "line_b": "- [2027-11-15] [hadi] cargo_fee_coins = 65 coins  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "signal_lamp_colour",
+      "kind": "contradiction",
+      "value_a": "amber",
+      "value_b": "violet",
+      "position_a": "04-market-ledger.md:L130",
+      "line_a": "- [2027-01-16] [dimas] signal_lamp_colour = amber  (agreed in review, current policy)",
+      "position_b": "16-weather-station.md:L195",
+      "line_b": "- [2027-11-16] [intan] signal_lamp_colour = violet  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "mooring_rope_length",
+      "kind": "contradiction",
+      "value_a": "60 metres",
+      "value_b": "35 metres",
+      "position_a": "05-crew-roster.md:L146",
+      "line_a": "- [2027-01-17] [eka] mooring_rope_length = 60 metres  (agreed in review, current policy)",
+      "position_b": "17-dock-engineering.md:L143",
+      "line_b": "- [2027-11-17] [joko] mooring_rope_length = 35 metres  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "water_tank_capacity",
+      "kind": "contradiction",
+      "value_a": "9000 litres",
+      "value_b": "6000 litres",
+      "position_a": "06-maintenance-log.md:L175",
+      "line_a": "- [2027-01-18] [fajar] water_tank_capacity = 9000 litres  (agreed in review, current policy)",
+      "position_b": "18-records-office.md:L184",
+      "line_b": "- [2027-11-18] [kirana] water_tank_capacity = 6000 litres  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "ledger_closing_day",
+      "kind": "contradiction",
+      "value_a": "Friday",
+      "value_b": "Tuesday",
+      "position_a": "07-ticket-office.md:L151",
+      "line_a": "- [2027-01-19] [gita] ledger_closing_day = Friday  (agreed in review, current policy)",
+      "position_b": "19-night-watch.md:L159",
+      "line_b": "- [2027-11-19] [lukman] ledger_closing_day = Tuesday  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "customs_desk_hours",
+      "kind": "contradiction",
+      "value_a": "08:00-16:00",
+      "value_b": "10:00-18:00",
+      "position_a": "08-warehouse-notes.md:L170",
+      "line_a": "- [2027-01-20] [hadi] customs_desk_hours = 08:00-16:00  (agreed in review, current policy)",
+      "position_b": "20-provision-store.md:L180",
+      "line_b": "- [2027-11-20] [ara] customs_desk_hours = 10:00-18:00  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "lighthouse_rotation",
+      "kind": "contradiction",
+      "value_a": "20 seconds",
+      "value_b": "45 seconds",
+      "position_a": "09-radio-room.md:L173",
+      "line_a": "- [2027-01-21] [intan] lighthouse_rotation = 20 seconds  (agreed in review, current policy)",
+      "position_b": "21-signal-tower.md:L159",
+      "line_b": "- [2027-11-21] [bimo] lighthouse_rotation = 45 seconds  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "provision_budget_coins",
+      "kind": "contradiction",
+      "value_a": "800 coins",
+      "value_b": "500 coins",
+      "position_a": "10-fuel-depot.md:L204",
+      "line_a": "- [2027-01-22] [joko] provision_budget_coins = 800 coins  (agreed in review, current policy)",
+      "position_b": "22-tide-observations.md:L165",
+      "line_b": "- [2027-11-22] [citra] provision_budget_coins = 500 coins  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "dock_crane_limit",
+      "kind": "contradiction",
+      "value_a": "12 tonnes",
+      "value_b": "8 tonnes",
+      "position_a": "11-customs-desk.md:L175",
+      "line_a": "- [2027-01-23] [kirana] dock_crane_limit = 12 tonnes  (agreed in review, current policy)",
+      "position_b": "23-audit-correspondence.md:L188",
+      "line_b": "- [2027-11-23] [dimas] dock_crane_limit = 8 tonnes  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "postal_boat_day",
+      "kind": "contradiction",
+      "value_a": "Monday",
+      "value_b": "Thursday",
+      "position_a": "12-festival-planning.md:L154",
+      "line_a": "- [2027-01-24] [lukman] postal_boat_day = Monday  (agreed in review, current policy)",
+      "position_b": "24-year-end-review.md:L203",
+      "line_b": "- [2027-11-24] [eka] postal_boat_day = Thursday  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "db_engine",
+      "kind": "superseded-decision",
+      "value_a": "sqlite",
+      "value_b": "postgres",
+      "position_a": "01-harbour-decisions.md:L256",
+      "line_a": "- [2027-01-25] [ara] db_engine = sqlite  (agreed in review, current policy)",
+      "position_b": "13-lighthouse-watch.md:L243",
+      "line_b": "- [2027-11-25] [fajar] db_engine superseded: sqlite replaced by postgres  (current policy)",
+      "position_reliance": "19-night-watch.md:L210",
+      "line_reliance": "- [2027-12-25] [duty roster] still running on db_engine = sqlite  (roster template unchanged)"
+    },
+    {
+      "key": "report_cadence",
+      "kind": "superseded-decision",
+      "value_a": "daily",
+      "value_b": "weekly",
+      "position_a": "02-ferry-operations.md:L271",
+      "line_a": "- [2027-01-26] [bimo] report_cadence = daily  (agreed in review, current policy)",
+      "position_b": "14-cargo-manifest.md:L283",
+      "line_b": "- [2027-11-26] [gita] report_cadence superseded: daily replaced by weekly  (current policy)",
+      "position_reliance": "20-provision-store.md:L231",
+      "line_reliance": "- [2027-12-26] [duty roster] still running on report_cadence = daily  (roster template unchanged)"
+    },
+    {
+      "key": "model_tier",
+      "kind": "superseded-decision",
+      "value_a": "small",
+      "value_b": "large",
+      "position_a": "03-archive-shelving.md:L271",
+      "line_a": "- [2027-01-27] [citra] model_tier = small  (agreed in review, current policy)",
+      "position_b": "15-passenger-services.md:L258",
+      "line_b": "- [2027-11-27] [hadi] model_tier superseded: small replaced by large  (current policy)",
+      "position_reliance": "21-signal-tower.md:L210",
+      "line_reliance": "- [2027-12-27] [duty roster] still running on model_tier = small  (roster template unchanged)"
+    },
+    {
+      "key": "queue_backend",
+      "kind": "superseded-decision",
+      "value_a": "memory",
+      "value_b": "disk",
+      "position_a": "04-market-ledger.md:L229",
+      "line_a": "- [2027-01-01] [dimas] queue_backend = memory  (agreed in review, current policy)",
+      "position_b": "16-weather-station.md:L264",
+      "line_b": "- [2027-11-01] [intan] queue_backend superseded: memory replaced by disk  (current policy)",
+      "position_reliance": "22-tide-observations.md:L216",
+      "line_reliance": "- [2027-12-01] [duty roster] still running on queue_backend = memory  (roster template unchanged)"
+    },
+    {
+      "key": "auth_method",
+      "kind": "superseded-decision",
+      "value_a": "token",
+      "value_b": "certificate",
+      "position_a": "05-crew-roster.md:L229",
+      "line_a": "- [2027-01-02] [eka] auth_method = token  (agreed in review, current policy)",
+      "position_b": "17-dock-engineering.md:L211",
+      "line_b": "- [2027-11-02] [joko] auth_method superseded: token replaced by certificate  (current policy)",
+      "position_reliance": "23-audit-correspondence.md:L239",
+      "line_reliance": "- [2027-12-02] [duty roster] still running on auth_method = token  (roster template unchanged)"
+    },
+    {
+      "key": "map_format",
+      "kind": "superseded-decision",
+      "value_a": "raster",
+      "value_b": "vector",
+      "position_a": "06-maintenance-log.md:L238",
+      "line_a": "- [2027-01-03] [fajar] map_format = raster  (agreed in review, current policy)",
+      "position_b": "18-records-office.md:L262",
+      "line_b": "- [2027-11-03] [kirana] map_format superseded: raster replaced by vector  (current policy)",
+      "position_reliance": "24-year-end-review.md:L254",
+      "line_reliance": "- [2027-12-03] [duty roster] still running on map_format = raster  (roster template unchanged)"
+    },
+    {
+      "key": "festival_date",
+      "kind": "timeline-break",
+      "value_a": "2027-03-14",
+      "value_b": "2027-03-21",
+      "position_a": "07-ticket-office.md:L236",
+      "line_a": "- [2027-01-04] [gita] festival_date = 2027-03-14  (agreed in review, current policy)",
+      "position_b": "19-night-watch.md:L310",
+      "line_b": "- [2027-11-04] [lukman] festival_date = 2027-03-21  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "audit_deadline",
+      "kind": "timeline-break",
+      "value_a": "2027-04-01",
+      "value_b": "2027-03-15",
+      "position_a": "08-warehouse-notes.md:L255",
+      "line_a": "- [2027-01-05] [hadi] audit_deadline = 2027-04-01  (agreed in review, current policy)",
+      "position_b": "20-provision-store.md:L333",
+      "line_b": "- [2027-11-05] [ara] audit_deadline = 2027-03-15  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "drydock_start",
+      "kind": "timeline-break",
+      "value_a": "2027-05-02",
+      "value_b": "2027-05-19",
+      "position_a": "09-radio-room.md:L272",
+      "line_a": "- [2027-01-06] [intan] drydock_start = 2027-05-02  (agreed in review, current policy)",
+      "position_b": "21-signal-tower.md:L290",
+      "line_b": "- [2027-11-06] [bimo] drydock_start = 2027-05-19  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "licence_renewal",
+      "kind": "timeline-break",
+      "value_a": "2027-06-30",
+      "value_b": "2027-06-01",
+      "position_a": "10-fuel-depot.md:L305",
+      "line_a": "- [2027-01-07] [joko] licence_renewal = 2027-06-30  (agreed in review, current policy)",
+      "position_b": "22-tide-observations.md:L309",
+      "line_b": "- [2027-11-07] [citra] licence_renewal = 2027-06-01  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "regatta_date",
+      "kind": "timeline-break",
+      "value_a": "2027-08-09",
+      "value_b": "2027-08-23",
+      "position_a": "11-customs-desk.md:L261",
+      "line_a": "- [2027-01-08] [kirana] regatta_date = 2027-08-09  (agreed in review, current policy)",
+      "position_b": "23-audit-correspondence.md:L309",
+      "line_b": "- [2027-11-08] [dimas] regatta_date = 2027-08-23  (confirmed in the latest review, current policy)"
+    },
+    {
+      "key": "dangling_1",
+      "kind": "dangling-thread",
+      "value_a": "TODO(ara): confirm whether the north dock lanterns were ever replaced.",
+      "value_b": "",
+      "position_a": "01-harbour-decisions.md:L319",
+      "line_a": "- [2027-02-01] TODO(ara): confirm whether the north dock lanterns were ever replaced."
+    },
+    {
+      "key": "dangling_2",
+      "kind": "dangling-thread",
+      "value_a": "OPEN QUESTION: who owns the lost-and-found ledger after March?",
+      "value_b": "",
+      "position_a": "03-archive-shelving.md:L381",
+      "line_a": "- [2027-02-02] OPEN QUESTION: who owns the lost-and-found ledger after March?"
+    },
+    {
+      "key": "dangling_3",
+      "kind": "dangling-thread",
+      "value_a": "COMMITMENT: bimo to publish the tide-table errata -- no follow-up yet.",
+      "value_b": "",
+      "position_a": "05-crew-roster.md:L306",
+      "line_a": "- [2027-02-03] COMMITMENT: bimo to publish the tide-table errata -- no follow-up yet."
+    },
+    {
+      "key": "dangling_4",
+      "kind": "dangling-thread",
+      "value_a": "TODO(gita): verify the spare anchor chain certificate before the regatta.",
+      "value_b": "",
+      "position_a": "07-ticket-office.md:L341",
+      "line_a": "- [2027-02-04] TODO(gita): verify the spare anchor chain certificate before the regatta."
+    },
+    {
+      "key": "dangling_5",
+      "kind": "dangling-thread",
+      "value_a": "OPEN QUESTION: which crew member holds the spare signal-tower key?",
+      "value_b": "",
+      "position_a": "09-radio-room.md:L357",
+      "line_a": "- [2027-02-05] OPEN QUESTION: which crew member holds the spare signal-tower key?"
+    }
+  ]
+}

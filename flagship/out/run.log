@@ -1,0 +1,14 @@
+files=24 lines=29871 corpus_chars=4247049 prompt_chars=4248312
+usage={'prompt_tokens': 1176021, 'completion_tokens': 21991, 'total_tokens': 1198012, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 17104}} finish=stop duration_s=318.6 content_chars=16922
+{
+  "planted": 40,
+  "matched": 40,
+  "tiers": {
+    "A": 29,
+    "B": 5,
+    "C": 6
+  },
+  "kind_ok": 40,
+  "false_positives": 0,
+  "missed": []
+}

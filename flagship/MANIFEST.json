@@ -1,0 +1,36 @@
+{
+  "run": "flagship >1M token, one Savant request, synthetic corpus",
+  "usage": {
+    "prompt_tokens": 1176021,
+    "completion_tokens": 21991,
+    "total_tokens": 1198012,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 17104
+    }
+  },
+  "duration_s": 318.6,
+  "finish_reason": "stop",
+  "score": {
+    "planted": 40,
+    "matched": 40,
+    "tiers": {
+      "A": 39,
+      "B": 0,
+      "C": 1
+    },
+    "kind_ok": 40,
+    "false_positives": 0,
+    "missed": []
+  },
+  "reproduce": [
+    "python3 flagship/generate_flagship.py   # deterministic corpus",
+    "python3 flagship/run_flagship.py --dry  # prompt size, no API call",
+    "SUBQ_API_KEY=<your-key> python3 flagship/run_flagship.py  # one live Savant request; refuses to rerun while out/run-started.json exists",
+    "python3 flagship/rescore.py             # offline tier + citation check of preserved artefacts"
+  ],
+  "note": "no secret/token in bundle; corpus fully synthetic; model subq-savant-latest, temperature 1, single run",
+  "score_note": "Tiers rescored offline from raw artefacts with corrected tier logic (superseded evidence pair = supersession + reliance positions; dangling-thread is single-sided). The in-run scorer printed A29 B5 C6 in out/run.log; that log is preserved unchanged for transparency. Independent exact-line citation check: 74/75."
+}

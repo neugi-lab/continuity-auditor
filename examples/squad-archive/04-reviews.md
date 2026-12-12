@@ -1,0 +1,111 @@
+# Reviews (synthetic)
+
+- [2026-04-11] [citra] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-04-11] [eka] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on market prices; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-04-11] [eka] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on tide tables; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on market prices; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on market prices; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on tide tables; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-04-11] [dimas] ferry_capacity = 80  (per latest sync)
+- [2026-04-11] [dimas] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-04-11] [eka] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-04-11] [eka] routine note on tide tables; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-11] [eka] routine note on market prices; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-11] [eka] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-11] [eka] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-04-11] [ara] gate_opens = dusk  (per latest sync)
+- [2026-04-11] [fajar] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on tide tables; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on market prices; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-04-11] [eka] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-04-11] [dimas] db_engine = postgres  (per latest sync)
+- [2026-04-11] [bimo] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-04-11] [citra] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-04-11] [dimas] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on market prices; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-11] [ara] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-11] [eka] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-11] [bimo] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-04-11] [fajar] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-04-11] [ara] festival_date = 2026-03-21  (per latest sync)
+- [2026-04-01] [fajar] routine note on market prices; nothing decided, nothing changed.
+- [2026-04-01] [bimo] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-01] [ara] routine note on tide tables; nothing decided, nothing changed.
+- [2026-04-01] [citra] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-04-01] [dimas] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-01] [dimas] routine note on signal flags; nothing decided, nothing changed.
+- [2026-04-01] [fajar] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-04-01] [fajar] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-04-01] [ara] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-04-01] [citra] routine note on market prices; nothing decided, nothing changed.
+- [2026-04-01] [bimo] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-04-01] [dimas] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-01] [citra] cache_ttl_seconds = 900  (supersedes 300, old value retired everywhere)
+- [2026-04-01] [ara] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-04-01] [bimo] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-04-01] [citra] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-04-01] [citra] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-04-01] [dimas] routine note on tide tables; nothing decided, nothing changed.
+- [2026-04-01] [citra] routine note on tide tables; nothing decided, nothing changed.
+- [2026-04-01] [eka] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-04-01] [dimas] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-04-01] [eka] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-04-01] [ara] routine note on tide tables; nothing decided, nothing changed.
+- [2026-04-01] [eka] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-04-01] [citra] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-04-01] [citra] log_level = debug  (supersedes info, old value retired everywhere)

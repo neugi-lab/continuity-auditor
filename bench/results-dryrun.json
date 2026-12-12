@@ -1,0 +1,653 @@
+{
+  "seed": 20261212,
+  "corpus_chars": 307930,
+  "approx_tokens": 76982,
+  "pairs": 24,
+  "regimes": {
+    "one_shot": {
+      "overall": [
+        24,
+        24
+      ],
+      "near_lt_4000": [
+        10,
+        10
+      ],
+      "far_gte_4000": [
+        14,
+        14
+      ],
+      "very_far_gte_16000": [
+        6,
+        6
+      ]
+    },
+    "chunk_2000": {
+      "overall": [
+        3,
+        24
+      ],
+      "near_lt_4000": [
+        3,
+        10
+      ],
+      "far_gte_4000": [
+        0,
+        14
+      ],
+      "very_far_gte_16000": [
+        0,
+        6
+      ]
+    },
+    "chunk_2000_overlap25": {
+      "overall": [
+        4,
+        24
+      ],
+      "near_lt_4000": [
+        4,
+        10
+      ],
+      "far_gte_4000": [
+        0,
+        14
+      ],
+      "very_far_gte_16000": [
+        0,
+        6
+      ]
+    },
+    "chunk_4000": {
+      "overall": [
+        6,
+        24
+      ],
+      "near_lt_4000": [
+        6,
+        10
+      ],
+      "far_gte_4000": [
+        0,
+        14
+      ],
+      "very_far_gte_16000": [
+        0,
+        6
+      ]
+    },
+    "chunk_4000_overlap25": {
+      "overall": [
+        7,
+        24
+      ],
+      "near_lt_4000": [
+        7,
+        10
+      ],
+      "far_gte_4000": [
+        0,
+        14
+      ],
+      "very_far_gte_16000": [
+        0,
+        6
+      ]
+    },
+    "chunk_8000": {
+      "overall": [
+        10,
+        24
+      ],
+      "near_lt_4000": [
+        8,
+        10
+      ],
+      "far_gte_4000": [
+        2,
+        14
+      ],
+      "very_far_gte_16000": [
+        0,
+        6
+      ]
+    },
+    "chunk_8000_overlap25": {
+      "overall": [
+        11,
+        24
+      ],
+      "near_lt_4000": [
+        9,
+        10
+      ],
+      "far_gte_4000": [
+        2,
+        14
+      ],
+      "very_far_gte_16000": [
+        0,
+        6
+      ]
+    },
+    "chunk_16000": {
+      "overall": [
+        14,
+        24
+      ],
+      "near_lt_4000": [
+        9,
+        10
+      ],
+      "far_gte_4000": [
+        5,
+        14
+      ],
+      "very_far_gte_16000": [
+        0,
+        6
+      ]
+    },
+    "chunk_16000_overlap25": {
+      "overall": [
+        16,
+        24
+      ],
+      "near_lt_4000": [
+        10,
+        10
+      ],
+      "far_gte_4000": [
+        6,
+        14
+      ],
+      "very_far_gte_16000": [
+        0,
+        6
+      ]
+    }
+  },
+  "rows": [
+    {
+      "pair": 0,
+      "entity": "ENTITY-00",
+      "a_pos": 138,
+      "b_pos": 338,
+      "distance": 200,
+      "values": [
+        "alpha0",
+        "omega0"
+      ],
+      "one_shot": true,
+      "chunk_2000": true,
+      "chunk_2000_overlap25": true,
+      "chunk_4000": true,
+      "chunk_4000_overlap25": true,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 1,
+      "entity": "ENTITY-01",
+      "a_pos": 1992,
+      "b_pos": 2792,
+      "distance": 800,
+      "values": [
+        "alpha1",
+        "omega1"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": true,
+      "chunk_4000": true,
+      "chunk_4000_overlap25": true,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 2,
+      "entity": "ENTITY-02",
+      "a_pos": 3633,
+      "b_pos": 5133,
+      "distance": 1500,
+      "values": [
+        "alpha2",
+        "omega2"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": true,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 3,
+      "entity": "ENTITY-03",
+      "a_pos": 7006,
+      "b_pos": 10006,
+      "distance": 3000,
+      "values": [
+        "alpha3",
+        "omega3"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 4,
+      "entity": "ENTITY-04",
+      "a_pos": 11019,
+      "b_pos": 14819,
+      "distance": 3800,
+      "values": [
+        "alpha4",
+        "omega4"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 5,
+      "entity": "ENTITY-05",
+      "a_pos": 16465,
+      "b_pos": 20665,
+      "distance": 4200,
+      "values": [
+        "alpha5",
+        "omega5"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 6,
+      "entity": "ENTITY-06",
+      "a_pos": 21989,
+      "b_pos": 27989,
+      "distance": 6000,
+      "values": [
+        "alpha6",
+        "omega6"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": false
+    },
+    {
+      "pair": 7,
+      "entity": "ENTITY-07",
+      "a_pos": 29358,
+      "b_pos": 38358,
+      "distance": 9000,
+      "values": [
+        "alpha7",
+        "omega7"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 8,
+      "entity": "ENTITY-08",
+      "a_pos": 39923,
+      "b_pos": 53923,
+      "distance": 14000,
+      "values": [
+        "alpha8",
+        "omega8"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": false
+    },
+    {
+      "pair": 9,
+      "entity": "ENTITY-09",
+      "a_pos": 54478,
+      "b_pos": 74478,
+      "distance": 20000,
+      "values": [
+        "alpha9",
+        "omega9"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": false
+    },
+    {
+      "pair": 10,
+      "entity": "ENTITY-10",
+      "a_pos": 75298,
+      "b_pos": 105298,
+      "distance": 30000,
+      "values": [
+        "alpha10",
+        "omega10"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": false
+    },
+    {
+      "pair": 11,
+      "entity": "ENTITY-11",
+      "a_pos": 106796,
+      "b_pos": 151796,
+      "distance": 45000,
+      "values": [
+        "alpha11",
+        "omega11"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": false
+    },
+    {
+      "pair": 12,
+      "entity": "ENTITY-12",
+      "a_pos": 152912,
+      "b_pos": 153112,
+      "distance": 200,
+      "values": [
+        "alpha12",
+        "omega12"
+      ],
+      "one_shot": true,
+      "chunk_2000": true,
+      "chunk_2000_overlap25": true,
+      "chunk_4000": true,
+      "chunk_4000_overlap25": true,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 13,
+      "entity": "ENTITY-13",
+      "a_pos": 154737,
+      "b_pos": 155537,
+      "distance": 800,
+      "values": [
+        "alpha13",
+        "omega13"
+      ],
+      "one_shot": true,
+      "chunk_2000": true,
+      "chunk_2000_overlap25": true,
+      "chunk_4000": true,
+      "chunk_4000_overlap25": true,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 14,
+      "entity": "ENTITY-14",
+      "a_pos": 157395,
+      "b_pos": 158895,
+      "distance": 1500,
+      "values": [
+        "alpha14",
+        "omega14"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": true,
+      "chunk_4000_overlap25": true,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 15,
+      "entity": "ENTITY-15",
+      "a_pos": 159930,
+      "b_pos": 162930,
+      "distance": 3000,
+      "values": [
+        "alpha15",
+        "omega15"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": true,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 16,
+      "entity": "ENTITY-16",
+      "a_pos": 164077,
+      "b_pos": 167877,
+      "distance": 3800,
+      "values": [
+        "alpha16",
+        "omega16"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": true,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 17,
+      "entity": "ENTITY-17",
+      "a_pos": 169119,
+      "b_pos": 173319,
+      "distance": 4200,
+      "values": [
+        "alpha17",
+        "omega17"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": true,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 18,
+      "entity": "ENTITY-18",
+      "a_pos": 174780,
+      "b_pos": 180780,
+      "distance": 6000,
+      "values": [
+        "alpha18",
+        "omega18"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": true,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 19,
+      "entity": "ENTITY-19",
+      "a_pos": 182004,
+      "b_pos": 191004,
+      "distance": 9000,
+      "values": [
+        "alpha19",
+        "omega19"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 20,
+      "entity": "ENTITY-20",
+      "a_pos": 192315,
+      "b_pos": 206315,
+      "distance": 14000,
+      "values": [
+        "alpha20",
+        "omega20"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": true,
+      "chunk_16000_overlap25": true
+    },
+    {
+      "pair": 21,
+      "entity": "ENTITY-21",
+      "a_pos": 207861,
+      "b_pos": 227861,
+      "distance": 20000,
+      "values": [
+        "alpha21",
+        "omega21"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": false
+    },
+    {
+      "pair": 22,
+      "entity": "ENTITY-22",
+      "a_pos": 228974,
+      "b_pos": 258974,
+      "distance": 30000,
+      "values": [
+        "alpha22",
+        "omega22"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": false
+    },
+    {
+      "pair": 23,
+      "entity": "ENTITY-23",
+      "a_pos": 259617,
+      "b_pos": 304617,
+      "distance": 45000,
+      "values": [
+        "alpha23",
+        "omega23"
+      ],
+      "one_shot": true,
+      "chunk_2000": false,
+      "chunk_2000_overlap25": false,
+      "chunk_4000": false,
+      "chunk_4000_overlap25": false,
+      "chunk_8000": false,
+      "chunk_8000_overlap25": false,
+      "chunk_16000": false,
+      "chunk_16000_overlap25": false
+    }
+  ],
+  "note": "Visibility-ceiling dry-run, no API call. Live Savant recall measured separately; see results/live-large."
+}

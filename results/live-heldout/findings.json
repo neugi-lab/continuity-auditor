@@ -1,0 +1,142 @@
+{
+  "mode": "SubQ Savant live (subq-savant-1.4), one request",
+  "stats": {
+    "files": 4,
+    "lines": 3590,
+    "corpus_chars": 294773,
+    "approx_tokens": 73693
+  },
+  "usage": {
+    "prompt_tokens": 61617,
+    "completion_tokens": 6837,
+    "total_tokens": 68454,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5850
+    }
+  },
+  "findings": [
+    {
+      "kind": "contradiction",
+      "claim_a": "Ledger backup copies are purged after one week.",
+      "position_a": "01-notes.md:L448",
+      "claim_b": "Backups of the ledger are kept for thirty days before deletion.",
+      "position_b": "03-notes.md:L448",
+      "explanation": "Two incompatible retention periods are stated for the same ledger backups.",
+      "confidence": 0.95,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    },
+    {
+      "kind": "timeline-break",
+      "claim_a": "Ticket sales close on 10 May, after the festival has already opened on 3 May.",
+      "position_a": "01-notes.md:L670",
+      "claim_b": "The festival opens on 3 May, a week after tickets close on 26 April.",
+      "position_b": "03-notes.md:L670",
+      "explanation": "The ticket close date and the ordering of ticket sales versus the festival opening conflict: 10 May after opening versus 26 April before opening.",
+      "confidence": 0.95,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    },
+    {
+      "kind": "timeline-break",
+      "claim_a": "Board review is scheduled for 20 March, before the audit deadline of 1 April.",
+      "position_a": "02-notes.md:L670",
+      "claim_b": "The audit must finish by 1 April so the board can review it on 5 April.",
+      "position_b": "04-notes.md:L670",
+      "explanation": "The board review date is 20 March in one statement and 5 April in the other, and the audit/review ordering also conflicts.",
+      "confidence": 0.95,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    },
+    {
+      "kind": "superseded-decision",
+      "claim_a": "We store records in SQLite; the migration to Postgres replaces that choice for all new writes.",
+      "position_a": "01-notes.md:L449",
+      "claim_b": "The runbook still tells on-call to open the SQLite file when writes fail.",
+      "position_b": "03-notes.md:L669",
+      "explanation": "The Postgres migration explicitly replaces SQLite for new writes, but the runbook still relies on SQLite for failure handling.",
+      "confidence": 0.92,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    },
+    {
+      "kind": "contradiction",
+      "claim_a": "Cached pages stay fresh for fifteen minutes in the public tier.",
+      "position_a": "02-notes.md:L448",
+      "claim_b": "The public cache holds pages for five minutes.",
+      "position_b": "04-notes.md:L448",
+      "explanation": "The public cache TTL is stated as fifteen minutes in one place and five minutes in another.",
+      "confidence": 0.92,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    },
+    {
+      "kind": "superseded-decision",
+      "claim_a": "Reports go out weekly, and the new cadence replaces weekly with a daily digest.",
+      "position_a": "02-notes.md:L449",
+      "claim_b": "The team calendar still blocks Friday for the weekly report nobody replaced there.",
+      "position_b": "04-notes.md:L669",
+      "explanation": "The daily digest explicitly replaces weekly reporting, but the team calendar still relies on the old weekly report schedule.",
+      "confidence": 0.92,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    },
+    {
+      "kind": "contradiction",
+      "claim_a": "Mira owns the release checklist and signs every production deploy.",
+      "position_a": "02-notes.md:L227",
+      "claim_b": "Deploy authority sits with Jonas; he alone signs production releases.",
+      "position_b": "04-notes.md:L447",
+      "explanation": "The same deploy-signing authority is assigned incompatibly: Mira signs every deploy versus Jonas alone signs releases.",
+      "confidence": 0.9,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    },
+    {
+      "kind": "contradiction",
+      "claim_a": "The harbour ferry is certified to carry one hundred and twenty passengers on every crossing.",
+      "position_a": "01-notes.md:L227",
+      "claim_b": "Safety briefing notes the same harbour ferry may embark at most eighty people.",
+      "position_b": "03-notes.md:L447",
+      "explanation": "Both statements give incompatible passenger limits for the same harbour ferry, with no replacement framing.",
+      "confidence": 0.88,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    },
+    {
+      "kind": "dangling-thread",
+      "claim_a": "Someone still needs to decide who pays for the damaged pier gate; no owner was named.",
+      "position_a": "01-notes.md:L671",
+      "claim_b": "Someone still needs to decide who pays for the damaged pier gate; no owner was named.",
+      "position_b": "01-notes.md:L671",
+      "explanation": "An open decision is recorded with no owner, and no later resolution appears anywhere in the archive.",
+      "confidence": 0.85,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    },
+    {
+      "kind": "dangling-thread",
+      "claim_a": "The question of whether night ferries run in winter was left open for the harbour master.",
+      "position_a": "02-notes.md:L671",
+      "claim_b": "The question of whether night ferries run in winter was left open for the harbour master.",
+      "position_b": "02-notes.md:L671",
+      "explanation": "The night-ferry winter question is left open; the later winter timetable line answers a bus question, not this one.",
+      "confidence": 0.85,
+      "quote_verified": true,
+      "position_verified": true,
+      "problems": []
+    }
+  ]
+}

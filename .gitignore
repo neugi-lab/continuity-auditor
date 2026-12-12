@@ -1,0 +1,11 @@
+# generated demo output (preserved evidence lives in results/ and flagship/out/)
+/out/
+bench/corpus-synthetic.txt
+
+# python
+__pycache__/
+*.py[cod]
+
+# secrets / local env -- keys come from the environment, never the repo
+.env
+*.env

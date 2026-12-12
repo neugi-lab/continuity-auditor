@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>One-Shot Continuity Auditor -- report</title>
+<style>
+ body{font-family:system-ui,sans-serif;background:#0f1226;color:#eef;
+      margin:0;padding:32px}
+ h1{font-size:28px;margin:0 0 4px} .sub{color:#aab;margin-bottom:24px}
+ .card{background:#1a1d3a;border:1px solid #34386b;border-radius:14px;
+       padding:18px;margin:0 0 16px}
+ .kind{background:#e8a94b;color:#1a1d3a;font-weight:700;border-radius:999px;
+       padding:2px 12px} .conf{color:#b7a6e3;margin-left:10px}
+ .badge{float:right;font-size:12px} .ok{color:#7ee2a0} .bad{color:#ff8a8a}
+ .pair{display:flex;gap:14px;align-items:stretch;margin-top:14px}
+ .side{flex:1;background:#12142b;border-radius:10px;padding:12px}
+ .pos{color:#e8a94b;font-family:monospace;font-size:13px}
+ blockquote{margin:8px 0 0;line-height:1.45}
+ .vs{align-self:center;color:#b7a6e3;font-weight:700}
+ .why{color:#ccd;line-height:1.5}
+</style></head><body>
+<h1>One-Shot Continuity Auditor</h1>
+<div class="sub">SubQ Savant live (subq-savant-1.4), one request &middot; 5 files &middot;
+733 lines &middot; 66,975 chars
+(~16,743 tokens) in ONE request &middot;
+15 findings</div>
+
+<article class="card">
+  <header><span class="kind">dangling-thread</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L19</div>
+      <blockquote>TODO(ara): confirm whether the north dock lanterns were ever replaced.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">02-ops-log.md:L19</div>
+      <blockquote>confirm whether the north dock lanterns were ever replaced.</blockquote></div>
+  </div>
+  <p class="why">The task asks for confirmation, but no later entry anywhere in the archive confirms whether the north dock lanterns were replaced; it remains open.</p>
+</article>
+<article class="card">
+  <header><span class="kind">dangling-thread</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L36</div>
+      <blockquote>OPEN QUESTION: who owns the lost-and-found ledger after March?</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">02-ops-log.md:L36</div>
+      <blockquote>who owns the lost-and-found ledger after March?</blockquote></div>
+  </div>
+  <p class="why">The ownership question is opened and never answered anywhere in the archive; no later entry assigns the lost-and-found ledger.</p>
+</article>
+<article class="card">
+  <header><span class="kind">dangling-thread</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L53</div>
+      <blockquote>COMMITMENT: bimo to publish the tide-table errata -- no follow-up yet.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">02-ops-log.md:L53</div>
+      <blockquote>no follow-up yet.</blockquote></div>
+  </div>
+  <p class="why">The commitment to publish tide-table errata is opened with no follow-up, and no later entry records publication or closure.</p>
+</article>
+<article class="card">
+  <header><span class="kind">timeline-break</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L241</div>
+      <blockquote>festival_date = 2026-03-14  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">04-reviews.md:L85</div>
+      <blockquote>festival_date = 2026-03-21  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">The same festival is assigned two different dates, 2026-03-14 and 2026-03-21; these cannot both be the festival date.</p>
+</article>
+<article class="card">
+  <header><span class="kind">timeline-break</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L265</div>
+      <blockquote>audit_deadline = 2026-04-01  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L112</div>
+      <blockquote>audit_deadline = 2026-03-15  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">The audit deadline is first 2026-04-01 and later 2026-03-15; the later deadline is earlier than the original and is already in the past when recorded on 2026-05-11.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L21</div>
+      <blockquote>deploy_window = 02:00  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">03-handoffs.md:L37</div>
+      <blockquote>deploy_window = 04:30  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">The January decision still records 02:00 as the agreed deploy window, while the later handoff sync states 04:30 for the same key; the old decision is not marked retired.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L48</div>
+      <blockquote>ferry_capacity = 120  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">04-reviews.md:L22</div>
+      <blockquote>ferry_capacity = 80  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two different capacities are recorded for the same ferry setting; the later review sync replaces 120 with 80 without retiring the earlier agreed value.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L70</div>
+      <blockquote>archive_owner = ara  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L36</div>
+      <blockquote>archive_owner = citra  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">The archive owner is still recorded as ara in the decisions log, while the later planning sync names citra; the earlier decision remains stated as an agreed value.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L97</div>
+      <blockquote>backup_retention_days = 30  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">03-handoffs.md:L63</div>
+      <blockquote>backup_retention_days = 7  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Retention is recorded as 30 days in January and 7 days in the later handoff; the old agreed value is not marked superseded.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L116</div>
+      <blockquote>gate_opens = dawn  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">04-reviews.md:L44</div>
+      <blockquote>gate_opens = dusk  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">The gate opening time is recorded as dawn and later as dusk for the same key; the earlier decision remains in the archive without a retirement note.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L133</div>
+      <blockquote>ticket_price_coins = 15  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L59</div>
+      <blockquote>ticket_price_coins = 25  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">The ticket price is 15 coins in the January decision and 25 coins in the later planning sync; the old price is still stated as agreed.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L159</div>
+      <blockquote>oncall_lead = bimo  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">03-handoffs.md:L83</div>
+      <blockquote>oncall_lead = fajar  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">The on-call lead is recorded as bimo and later as fajar; the earlier agreed assignment is not marked retired.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L178</div>
+      <blockquote>db_engine = sqlite  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">04-reviews.md:L66</div>
+      <blockquote>db_engine = postgres  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">The database engine is sqlite in the decisions log and postgres in the later review sync; both are stated as current values for the same key.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L197</div>
+      <blockquote>report_cadence = daily  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L79</div>
+      <blockquote>report_cadence = weekly  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Reporting cadence is daily in January and weekly in the later planning sync; the earlier agreed cadence remains recorded.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.82</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L224</div>
+      <blockquote>model_tier = small  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">03-handoffs.md:L110</div>
+      <blockquote>model_tier = large  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">The model tier is small in the decisions log and large in the later handoff; the old tier is still stated as an agreed decision.</p>
+</article>
+</body></html>

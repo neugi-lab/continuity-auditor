@@ -1,0 +1,898 @@
+# Notes
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the garden and asked about its history.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- The workshop manager ordered gloves, paper, and cleaning supplies for next week.
+- The library manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the library arrived late because the coast road was busy.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the ferry and asked about its history.
+- A school group visited the clinic and asked about its history.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- Deliveries to the ferry arrived late because the coast road was busy.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- A short meeting at the market covered staffing, supplies, and the weekend rota.
+- The workshop crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the library arrived late because the coast road was busy.
+- Deliveries to the market arrived late because the coast road was busy.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the workshop and asked about its history.
+- A short meeting at the market covered staffing, supplies, and the weekend rota.
+- A school group visited the market and asked about its history.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the bakery and asked about its history.
+- A school group visited the harbour and asked about its history.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- A school group visited the school and asked about its history.
+- A school group visited the ferry and asked about its history.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- A school group visited the garden and asked about its history.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the harbour and asked about its history.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- The clinic newsletter thanked helpers and listed opening hours for the month.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the clinic and asked about its history.
+- The garden newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the harbour covered staffing, supplies, and the weekend rota.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- A school group visited the library and asked about its history.
+- A short meeting at the bakery covered staffing, supplies, and the weekend rota.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- A school group visited the harbour and asked about its history.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- The garden manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the garden and asked about its history.
+- A school group visited the bakery and asked about its history.
+- A school group visited the bakery and asked about its history.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- Deliveries to the station arrived late because the coast road was busy.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the harbour sorted donations and labelled the storage boxes.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- A school group visited the harbour and asked about its history.
+- The library newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the workshop and asked about its history.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the market and asked about its history.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- The library newsletter thanked helpers and listed opening hours for the month.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- The workshop crew repainted the sign and swept the steps before visitors arrived.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the station and asked about its history.
+- A school group visited the harbour and asked about its history.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- The school crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the workshop and asked about its history.
+- A school group visited the library and asked about its history.
+- Rain delayed outdoor work near the library, so indoor repairs moved first.
+- A school group visited the library and asked about its history.
+- A school group visited the clinic and asked about its history.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the clinic, so indoor repairs moved first.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- A school group visited the bakery and asked about its history.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- A school group visited the station and asked about its history.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- Deliveries to the station arrived late because the coast road was busy.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- A short meeting at the harbour covered staffing, supplies, and the weekend rota.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- A school group visited the workshop and asked about its history.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- The clinic manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- Deliveries to the ferry arrived late because the coast road was busy.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- Deliveries to the market arrived late because the coast road was busy.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the market and asked about its history.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- Deliveries to the market arrived late because the coast road was busy.
+- A school group visited the school and asked about its history.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- A school group visited the station and asked about its history.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- A school group visited the bakery and asked about its history.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the station and asked about its history.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- A short meeting at the garden covered staffing, supplies, and the weekend rota.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- The clinic newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the bakery covered staffing, supplies, and the weekend rota.
+- The clinic manager ordered gloves, paper, and cleaning supplies for next week.
+- The school crew repainted the sign and swept the steps before visitors arrived.
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the station and asked about its history.
+- The garden manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the market arrived late because the coast road was busy.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- Deliveries to the library arrived late because the coast road was busy.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- The library newsletter thanked helpers and listed opening hours for the month.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the library and asked about its history.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- The garden manager ordered gloves, paper, and cleaning supplies for next week.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- Deliveries to the garden arrived late because the coast road was busy.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the harbour covered staffing, supplies, and the weekend rota.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- A school group visited the school and asked about its history.
+- A school group visited the school and asked about its history.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the ferry and asked about its history.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- A school group visited the ferry and asked about its history.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the market and asked about its history.
+- A school group visited the garden and asked about its history.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- A school group visited the station and asked about its history.
+- Mira owns the release checklist and signs every production deploy.
+- A school group visited the clinic and asked about its history.
+- Volunteers at the library sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Deliveries to the school arrived late because the coast road was busy.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- A school group visited the workshop and asked about its history.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Volunteers at the library sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- A short meeting at the garden covered staffing, supplies, and the weekend rota.
+- A school group visited the library and asked about its history.
+- Rain delayed outdoor work near the library, so indoor repairs moved first.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- A school group visited the workshop and asked about its history.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- The library newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- A school group visited the market and asked about its history.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The clinic manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the school and asked about its history.
+- The workshop manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the market arrived late because the coast road was busy.
+- A school group visited the station and asked about its history.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the library arrived late because the coast road was busy.
+- A short meeting at the market covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the bakery and asked about its history.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- A short meeting at the market covered staffing, supplies, and the weekend rota.
+- The garden newsletter thanked helpers and listed opening hours for the month.
+- The garden manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the bakery and asked about its history.
+- The workshop crew repainted the sign and swept the steps before visitors arrived.
+- The ferry newsletter thanked helpers and listed opening hours for the month.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the harbour sorted donations and labelled the storage boxes.
+- Volunteers at the harbour sorted donations and labelled the storage boxes.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Deliveries to the garden arrived late because the coast road was busy.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the clinic and asked about its history.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the bakery covered staffing, supplies, and the weekend rota.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the garden and asked about its history.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- The school crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- A school group visited the station and asked about its history.
+- Deliveries to the garden arrived late because the coast road was busy.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- The garden manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- A short meeting at the garden covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- Deliveries to the school arrived late because the coast road was busy.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the market sorted donations and labelled the storage boxes.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- Deliveries to the station arrived late because the coast road was busy.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- Deliveries to the school arrived late because the coast road was busy.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- The ferry newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the station and asked about its history.
+- Deliveries to the station arrived late because the coast road was busy.
+- A school group visited the workshop and asked about its history.
+- A school group visited the ferry and asked about its history.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- A school group visited the library and asked about its history.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- Deliveries to the garden arrived late because the coast road was busy.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the workshop and asked about its history.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- A school group visited the harbour and asked about its history.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the harbour covered staffing, supplies, and the weekend rota.
+- A school group visited the school and asked about its history.
+- A school group visited the workshop and asked about its history.
+- Volunteers at the harbour sorted donations and labelled the storage boxes.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- A school group visited the harbour and asked about its history.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the harbour and asked about its history.
+- A school group visited the garden and asked about its history.
+- A school group visited the market and asked about its history.
+- A school group visited the market and asked about its history.
+- Rain delayed outdoor work near the library, so indoor repairs moved first.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- Deliveries to the school arrived late because the coast road was busy.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- Deliveries to the school arrived late because the coast road was busy.
+- Volunteers at the garden sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the school and asked about its history.
+- Rain delayed outdoor work near the library, so indoor repairs moved first.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- Deliveries to the library arrived late because the coast road was busy.
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- Volunteers at the library sorted donations and labelled the storage boxes.
+- A school group visited the market and asked about its history.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- A school group visited the market and asked about its history.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the station and asked about its history.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- A short meeting at the market covered staffing, supplies, and the weekend rota.
+- A short meeting at the garden covered staffing, supplies, and the weekend rota.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Deliveries to the library arrived late because the coast road was busy.
+- A school group visited the garden and asked about its history.
+- The clinic newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- Deliveries to the station arrived late because the coast road was busy.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- The ferry newsletter thanked helpers and listed opening hours for the month.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Deliveries to the market arrived late because the coast road was busy.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- A school group visited the ferry and asked about its history.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- A school group visited the clinic and asked about its history.
+- A short meeting at the garden covered staffing, supplies, and the weekend rota.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the library, so indoor repairs moved first.
+- A school group visited the school and asked about its history.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the bakery and asked about its history.
+- A school group visited the clinic and asked about its history.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- A short meeting at the garden covered staffing, supplies, and the weekend rota.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- Cached pages stay fresh for fifteen minutes in the public tier.
+- Reports go out weekly, and the new cadence replaces weekly with a daily digest.
+- Volunteers at the market sorted donations and labelled the storage boxes.
+- Volunteers at the market sorted donations and labelled the storage boxes.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- The clinic manager ordered gloves, paper, and cleaning supplies for next week.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- Deliveries to the library arrived late because the coast road was busy.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the harbour and asked about its history.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the bakery and asked about its history.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- Deliveries to the station arrived late because the coast road was busy.
+- A school group visited the bakery and asked about its history.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the library and asked about its history.
+- Volunteers at the garden sorted donations and labelled the storage boxes.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- Deliveries to the market arrived late because the coast road was busy.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- A school group visited the workshop and asked about its history.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- Volunteers at the harbour sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The library newsletter thanked helpers and listed opening hours for the month.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the harbour covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- Volunteers at the market sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the library, so indoor repairs moved first.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the library arrived late because the coast road was busy.
+- Deliveries to the garden arrived late because the coast road was busy.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The clinic newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- The ferry newsletter thanked helpers and listed opening hours for the month.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the market arrived late because the coast road was busy.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- The workshop crew repainted the sign and swept the steps before visitors arrived.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The garden manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the workshop and asked about its history.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the ferry and asked about its history.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- Volunteers at the harbour sorted donations and labelled the storage boxes.
+- The workshop manager ordered gloves, paper, and cleaning supplies for next week.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the garden and asked about its history.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- The clinic manager ordered gloves, paper, and cleaning supplies for next week.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- The clinic newsletter thanked helpers and listed opening hours for the month.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The clinic manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- Deliveries to the garden arrived late because the coast road was busy.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the clinic and asked about its history.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- Deliveries to the garden arrived late because the coast road was busy.
+- The library manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the bakery covered staffing, supplies, and the weekend rota.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the market covered staffing, supplies, and the weekend rota.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- A school group visited the bakery and asked about its history.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- The ferry newsletter thanked helpers and listed opening hours for the month.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- The workshop manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the market arrived late because the coast road was busy.
+- A school group visited the harbour and asked about its history.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- The clinic newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the clinic, so indoor repairs moved first.
+- The garden manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the garden arrived late because the coast road was busy.
+- A school group visited the workshop and asked about its history.
+- A short meeting at the garden covered staffing, supplies, and the weekend rota.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- Volunteers at the garden sorted donations and labelled the storage boxes.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Volunteers at the garden sorted donations and labelled the storage boxes.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- Volunteers at the library sorted donations and labelled the storage boxes.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the harbour and asked about its history.
+- A school group visited the garden and asked about its history.
+- Rain delayed outdoor work near the library, so indoor repairs moved first.
+- The clinic manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the garden covered staffing, supplies, and the weekend rota.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the harbour and asked about its history.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the market and asked about its history.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the market arrived late because the coast road was busy.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- Volunteers at the harbour sorted donations and labelled the storage boxes.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the garden covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the harbour, so indoor repairs moved first.
+- The garden newsletter thanked helpers and listed opening hours for the month.
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the library sorted donations and labelled the storage boxes.
+- Volunteers at the garden sorted donations and labelled the storage boxes.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the school arrived late because the coast road was busy.
+- A school group visited the bakery and asked about its history.
+- Deliveries to the library arrived late because the coast road was busy.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- Rain delayed outdoor work near the clinic, so indoor repairs moved first.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- Volunteers at the library sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- Deliveries to the ferry arrived late because the coast road was busy.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the garden and asked about its history.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- The harbour newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Deliveries to the school arrived late because the coast road was busy.
+- Rain delayed outdoor work near the garden, so indoor repairs moved first.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the clinic, so indoor repairs moved first.
+- A school group visited the clinic and asked about its history.
+- Board review is scheduled for 20 March, before the audit deadline of 1 April.
+- The question of whether night ferries run in winter was left open for the harbour master.
+- TODO closed: the pier lighting was repaired and signed off by Mira.
+- The winter timetable question for buses was answered: buses run all winter.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the school arrived late because the coast road was busy.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- The clinic crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The school crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the workshop arrived late because the coast road was busy.
+- Rain delayed outdoor work near the bakery, so indoor repairs moved first.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- The bakery crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the market covered staffing, supplies, and the weekend rota.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- Deliveries to the school arrived late because the coast road was busy.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- The garden newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the workshop and asked about its history.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- Deliveries to the ferry arrived late because the coast road was busy.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- The library crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- The library newsletter thanked helpers and listed opening hours for the month.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the garden sorted donations and labelled the storage boxes.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- The garden newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- Volunteers at the school sorted donations and labelled the storage boxes.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the bakery and asked about its history.
+- The clinic newsletter thanked helpers and listed opening hours for the month.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the clinic and asked about its history.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- A school group visited the harbour and asked about its history.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- A short meeting at the market covered staffing, supplies, and the weekend rota.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- The ferry newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- A school group visited the market and asked about its history.
+- A school group visited the school and asked about its history.
+- A school group visited the harbour and asked about its history.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- A school group visited the bakery and asked about its history.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- The garden manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- The school crew repainted the sign and swept the steps before visitors arrived.
+- The school newsletter thanked helpers and listed opening hours for the month.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- The school crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- The clinic newsletter thanked helpers and listed opening hours for the month.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- The workshop crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- A school group visited the school and asked about its history.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the school and asked about its history.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- A school group visited the school and asked about its history.
+- Volunteers at the harbour sorted donations and labelled the storage boxes.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the clinic, so indoor repairs moved first.
+- Rain delayed outdoor work near the library, so indoor repairs moved first.
+- Deliveries to the garden arrived late because the coast road was busy.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- A short meeting at the harbour covered staffing, supplies, and the weekend rota.
+- A school group visited the market and asked about its history.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Deliveries to the library arrived late because the coast road was busy.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- The station crew repainted the sign and swept the steps before visitors arrived.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- The garden manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the station arrived late because the coast road was busy.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the market covered staffing, supplies, and the weekend rota.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- A short meeting at the harbour covered staffing, supplies, and the weekend rota.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- The market crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- A school group visited the library and asked about its history.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- A school group visited the library and asked about its history.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the station arrived late because the coast road was busy.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- A short meeting at the harbour covered staffing, supplies, and the weekend rota.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- Volunteers at the bakery sorted donations and labelled the storage boxes.
+- Volunteers at the workshop sorted donations and labelled the storage boxes.
+- The market newsletter thanked helpers and listed opening hours for the month.
+- The market manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the library, so indoor repairs moved first.
+- Volunteers at the ferry sorted donations and labelled the storage boxes.
+- The workshop newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the workshop covered staffing, supplies, and the weekend rota.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- The library manager ordered gloves, paper, and cleaning supplies for next week.
+- The station newsletter thanked helpers and listed opening hours for the month.
+- A short meeting at the clinic covered staffing, supplies, and the weekend rota.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- A school group visited the garden and asked about its history.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the garden sorted donations and labelled the storage boxes.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- A school group visited the harbour and asked about its history.
+- The ferry manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- The library manager ordered gloves, paper, and cleaning supplies for next week.
+- The school crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the garden sorted donations and labelled the storage boxes.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- A school group visited the bakery and asked about its history.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- Volunteers at the library sorted donations and labelled the storage boxes.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the workshop, so indoor repairs moved first.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the clinic, so indoor repairs moved first.
+- A school group visited the ferry and asked about its history.
+- The ferry newsletter thanked helpers and listed opening hours for the month.
+- Rain delayed outdoor work near the school, so indoor repairs moved first.
+- Rain delayed outdoor work near the clinic, so indoor repairs moved first.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Volunteers at the market sorted donations and labelled the storage boxes.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- Volunteers at the library sorted donations and labelled the storage boxes.
+- A short meeting at the station covered staffing, supplies, and the weekend rota.
+- The bakery manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the station, so indoor repairs moved first.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- A school group visited the garden and asked about its history.
+- The workshop crew repainted the sign and swept the steps before visitors arrived.
+- Rain delayed outdoor work near the clinic, so indoor repairs moved first.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- A school group visited the workshop and asked about its history.
+- The station manager ordered gloves, paper, and cleaning supplies for next week.
+- The library manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- A short meeting at the harbour covered staffing, supplies, and the weekend rota.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- The ferry crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the school covered staffing, supplies, and the weekend rota.
+- A school group visited the school and asked about its history.
+- A school group visited the library and asked about its history.
+- The harbour crew repainted the sign and swept the steps before visitors arrived.
+- A short meeting at the library covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- Volunteers at the station sorted donations and labelled the storage boxes.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the clinic arrived late because the coast road was busy.
+- The school crew repainted the sign and swept the steps before visitors arrived.
+- A school group visited the market and asked about its history.
+- Deliveries to the harbour arrived late because the coast road was busy.
+- A school group visited the school and asked about its history.
+- Rain delayed outdoor work near the ferry, so indoor repairs moved first.
+- Volunteers at the clinic sorted donations and labelled the storage boxes.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The workshop crew repainted the sign and swept the steps before visitors arrived.
+- The school manager ordered gloves, paper, and cleaning supplies for next week.
+- Rain delayed outdoor work near the clinic, so indoor repairs moved first.
+- A short meeting at the ferry covered staffing, supplies, and the weekend rota.
+- Rain delayed outdoor work near the market, so indoor repairs moved first.
+- The bakery newsletter thanked helpers and listed opening hours for the month.
+- The library manager ordered gloves, paper, and cleaning supplies for next week.
+- Deliveries to the bakery arrived late because the coast road was busy.
+- A school group visited the bakery and asked about its history.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- The harbour manager ordered gloves, paper, and cleaning supplies for next week.
+- The garden crew repainted the sign and swept the steps before visitors arrived.
+- Deliveries to the school arrived late because the coast road was busy.
+- A school group visited the library and asked about its history.
+- Deliveries to the station arrived late because the coast road was busy.

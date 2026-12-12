@@ -1,0 +1,110 @@
+# Handoffs (synthetic)
+
+- [2026-03-11] [fajar] routine note on market prices; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on market prices; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on signal flags; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on market prices; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on tide tables; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on market prices; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on signal flags; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on tide tables; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-03-11] [citra] deploy_window = 04:30  (per latest sync)
+- [2026-03-11] [eka] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on tide tables; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on tide tables; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on signal flags; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on tide tables; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on market prices; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on tide tables; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on tide tables; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on market prices; nothing decided, nothing changed.
+- [2026-03-11] [fajar] backup_retention_days = 7  (per latest sync)
+- [2026-03-11] [eka] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on signal flags; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on signal flags; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [dimas] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on market prices; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on signal flags; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on signal flags; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on signal flags; nothing decided, nothing changed.
+- [2026-03-11] [citra] oncall_lead = fajar  (per latest sync)
+- [2026-03-11] [ara] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on tide tables; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on dock lighting; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on tide tables; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on ticket ledger; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on archive shelving; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on ferry maintenance; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on market prices; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on lantern stock; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on harbour schedule; nothing decided, nothing changed.
+- [2026-03-11] [eka] routine note on weather over the strait; nothing decided, nothing changed.
+- [2026-03-11] [bimo] routine note on warehouse rota; nothing decided, nothing changed.
+- [2026-03-11] [citra] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [fajar] routine note on signal flags; nothing decided, nothing changed.
+- [2026-03-11] [ara] routine note on rice delivery; nothing decided, nothing changed.
+- [2026-03-11] [fajar] model_tier = large  (per latest sync)

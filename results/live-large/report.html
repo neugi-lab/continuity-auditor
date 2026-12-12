@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>One-Shot Continuity Auditor -- report</title>
+<style>
+ body{font-family:system-ui,sans-serif;background:#0f1226;color:#eef;
+      margin:0;padding:32px}
+ h1{font-size:28px;margin:0 0 4px} .sub{color:#aab;margin-bottom:24px}
+ .card{background:#1a1d3a;border:1px solid #34386b;border-radius:14px;
+       padding:18px;margin:0 0 16px}
+ .kind{background:#e8a94b;color:#1a1d3a;font-weight:700;border-radius:999px;
+       padding:2px 12px} .conf{color:#b7a6e3;margin-left:10px}
+ .badge{float:right;font-size:12px} .ok{color:#7ee2a0} .bad{color:#ff8a8a}
+ .pair{display:flex;gap:14px;align-items:stretch;margin-top:14px}
+ .side{flex:1;background:#12142b;border-radius:10px;padding:12px}
+ .pos{color:#e8a94b;font-family:monospace;font-size:13px}
+ blockquote{margin:8px 0 0;line-height:1.45}
+ .vs{align-self:center;color:#b7a6e3;font-weight:700}
+ .why{color:#ccd;line-height:1.5}
+</style></head><body>
+<h1>One-Shot Continuity Auditor</h1>
+<div class="sub">SubQ Savant live (subq-savant-1.4), one request &middot; 8 files &middot;
+3617 lines &middot; 502,357 chars
+(~125,589 tokens) in ONE request &middot;
+30 findings</div>
+
+<article class="card">
+  <header><span class="kind">timeline-break</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L392</div>
+      <blockquote>[2027-01-25] [ara] drydock_start = 2027-05-02  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L421</div>
+      <blockquote>[2027-03-11] [citra] drydock_start = 2027-05-19  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible dates for the same drydock start; this is a date conflict.</p>
+</article>
+<article class="card">
+  <header><span class="kind">timeline-break</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L391</div>
+      <blockquote>[2027-01-26] [bimo] licence_renewal = 2027-06-30  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">06-field-notes.md:L388</div>
+      <blockquote>[2027-04-11] [dimas] licence_renewal = 2027-06-01  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible renewal dates for the same licence.</p>
+</article>
+<article class="card">
+  <header><span class="kind">timeline-break</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">03-handoffs.md:L362</div>
+      <blockquote>[2027-01-23] [gita] festival_date = 2027-03-14  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">07-ledger.md:L335</div>
+      <blockquote>[2027-04-11] [ara] festival_date = 2027-03-21  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible dates for the same festival.</p>
+</article>
+<article class="card">
+  <header><span class="kind">timeline-break</span>
+    <span class="conf">confidence 0.95</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">04-reviews.md:L340</div>
+      <blockquote>[2027-01-24] [hadi] audit_deadline = 2027-04-01  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">08-retrospectives.md:L390</div>
+      <blockquote>[2027-05-11] [bimo] audit_deadline = 2027-03-15  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible deadlines for the same audit.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L59</div>
+      <blockquote>[2027-01-01] [ara] deploy_window = 02:00  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L51</div>
+      <blockquote>[2027-03-11] [citra] deploy_window = 04:30  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible values for deploy_window; the later line gives a different value but does not explicitly replace the earlier decision.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L114</div>
+      <blockquote>[2027-01-05] [eka] gate_opens = dawn  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L109</div>
+      <blockquote>[2027-04-11] [gita] gate_opens = dusk  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible values for gate_opens; no explicit replacement framing retires the earlier value.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L176</div>
+      <blockquote>[2027-01-09] [ara] radio_channel = 7  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L169</div>
+      <blockquote>[2027-05-11] [citra] radio_channel = 12  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible values for radio_channel; the later value is not explicitly framed as a replacement.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">01-decisions.md:L223</div>
+      <blockquote>[2027-01-13] [eka] passenger_limit = 300  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L214</div>
+      <blockquote>[2027-03-11] [gita] passenger_limit = 220  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible capacities for passenger_limit with no explicit replacement statement.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L73</div>
+      <blockquote>[2027-01-02] [bimo] ferry_capacity = 120  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">06-field-notes.md:L50</div>
+      <blockquote>[2027-04-11] [dimas] ferry_capacity = 80  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible capacities for ferry_capacity; the later line does not explicitly replace the earlier decision.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L118</div>
+      <blockquote>[2027-01-06] [fajar] ticket_price_coins = 15  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">06-field-notes.md:L105</div>
+      <blockquote>[2027-05-11] [hadi] ticket_price_coins = 25  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible prices for ticket_price_coins; no explicit replacement framing.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L163</div>
+      <blockquote>[2027-01-10] [bimo] crew_size = 14  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">06-field-notes.md:L170</div>
+      <blockquote>[2027-03-11] [dimas] crew_size = 11  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible values for crew_size; the later line is merely a different value.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L232</div>
+      <blockquote>[2027-01-14] [fajar] night_watch_posts = 4  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">06-field-notes.md:L233</div>
+      <blockquote>[2027-04-11] [hadi] night_watch_posts = 2  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible values for night_watch_posts with no explicit replacement statement.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">03-handoffs.md:L68</div>
+      <blockquote>[2027-01-03] [citra] archive_owner = ara  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">07-ledger.md:L41</div>
+      <blockquote>[2027-05-11] [eka] archive_owner = citra  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible owners for archive_owner; the later line does not explicitly replace the earlier decision.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">03-handoffs.md:L138</div>
+      <blockquote>[2027-01-07] [gita] oncall_lead = bimo  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">07-ledger.md:L101</div>
+      <blockquote>[2027-03-11] [ara] oncall_lead = fajar  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible values for oncall_lead; no explicit replacement framing.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">03-handoffs.md:L184</div>
+      <blockquote>[2027-01-11] [citra] fuel_reserve_litres = 4000  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">07-ledger.md:L160</div>
+      <blockquote>[2027-04-11] [eka] fuel_reserve_litres = 2500  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible fuel reserve values; the later value is not explicitly framed as replacing the earlier one.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">03-handoffs.md:L239</div>
+      <blockquote>[2027-01-15] [gita] cargo_fee_coins = 40  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">07-ledger.md:L204</div>
+      <blockquote>[2027-05-11] [ara] cargo_fee_coins = 65  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible cargo fees; no explicit replacement statement.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">04-reviews.md:L65</div>
+      <blockquote>[2027-01-04] [dimas] backup_retention_days = 30  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">08-retrospectives.md:L65</div>
+      <blockquote>[2027-03-11] [fajar] backup_retention_days = 7  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible retention periods for backup_retention_days.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">04-reviews.md:L104</div>
+      <blockquote>[2027-01-08] [hadi] warehouse_bays = 6  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">08-retrospectives.md:L136</div>
+      <blockquote>[2027-04-11] [bimo] warehouse_bays = 9  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible bay counts for warehouse_bays; no explicit replacement framing.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">04-reviews.md:L171</div>
+      <blockquote>[2027-01-12] [dimas] inspection_cycle_days = 90  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">08-retrospectives.md:L198</div>
+      <blockquote>[2027-05-11] [fajar] inspection_cycle_days = 45  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible inspection cycles; the later value does not explicitly replace the earlier decision.</p>
+</article>
+<article class="card">
+  <header><span class="kind">contradiction</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">04-reviews.md:L224</div>
+      <blockquote>[2027-01-16] [hadi] signal_lamp_colour = amber  (agreed in review)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">08-retrospectives.md:L267</div>
+      <blockquote>[2027-03-11] [bimo] signal_lamp_colour = violet  (per latest sync)</blockquote></div>
+  </div>
+  <p class="why">Two incompatible colours for signal_lamp_colour; no explicit replacement statement.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L616</div>
+      <blockquote>[2027-05-06] [dimas] db_engine = sqlite  (still current per runbook)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L285</div>
+      <blockquote>[2027-04-11] [citra] db_engine = postgres  (per latest sync, replacing the earlier decision)</blockquote></div>
+  </div>
+  <p class="why">The postgres line explicitly replaces the earlier db_engine decision, but sqlite is still asserted as current in the runbook.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">06-field-notes.md:L414</div>
+      <blockquote>[2027-05-06] [hadi] auth_method = token  (still current per runbook)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">05-planning.md:L349</div>
+      <blockquote>[2027-05-11] [gita] auth_method = certificate  (per latest sync, replacing the earlier decision)</blockquote></div>
+  </div>
+  <p class="why">The certificate line explicitly replaces the earlier auth_method decision, yet token is still asserted as current.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">07-ledger.md:L365</div>
+      <blockquote>[2027-05-06] [ara] map_format = raster  (still current per runbook)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">06-field-notes.md:L339</div>
+      <blockquote>[2027-03-11] [hadi] map_format = vector  (per latest sync, replacing the earlier decision)</blockquote></div>
+  </div>
+  <p class="why">The vector line explicitly replaces the earlier map_format decision, but raster is still asserted as current.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">04-reviews.md:L370</div>
+      <blockquote>[2027-05-06] [fajar] model_tier = small  (still current per runbook)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">07-ledger.md:L277</div>
+      <blockquote>[2027-03-11] [eka] model_tier = large  (per latest sync, replacing the earlier decision)</blockquote></div>
+  </div>
+  <p class="why">The large line explicitly replaces the earlier model_tier decision, yet small is still asserted as current.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">03-handoffs.md:L396</div>
+      <blockquote>[2027-05-06] [eka] report_cadence = daily  (still current per runbook)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">06-field-notes.md:L292</div>
+      <blockquote>[2027-05-11] [dimas] report_cadence = weekly  (per latest sync, replacing the earlier decision)</blockquote></div>
+  </div>
+  <p class="why">The weekly line explicitly replaces the earlier report_cadence decision, but daily is still asserted as current.</p>
+</article>
+<article class="card">
+  <header><span class="kind">superseded-decision</span>
+    <span class="conf">confidence 0.90</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">05-planning.md:L459</div>
+      <blockquote>[2027-05-06] [gita] queue_backend = memory  (still current per runbook)</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">08-retrospectives.md:L322</div>
+      <blockquote>[2027-04-11] [fajar] queue_backend = disk  (per latest sync, replacing the earlier decision)</blockquote></div>
+  </div>
+  <p class="why">The disk line explicitly replaces the earlier queue_backend decision, yet memory is still asserted as current.</p>
+</article>
+<article class="card">
+  <header><span class="kind">dangling-thread</span>
+    <span class="conf">confidence 0.85</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L443</div>
+      <blockquote>[2027-02-02] TODO(ara): confirm whether the north dock lanterns were ever replaced.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">02-ops-log.md:L443</div>
+      <blockquote>[2027-02-02] TODO(ara): confirm whether the north dock lanterns were ever replaced.</blockquote></div>
+  </div>
+  <p class="why">The TODO asks for confirmation and no later status or resolution appears anywhere in the archive.</p>
+</article>
+<article class="card">
+  <header><span class="kind">dangling-thread</span>
+    <span class="conf">confidence 0.85</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L492</div>
+      <blockquote>[2027-02-02] OPEN QUESTION: who owns the lost-and-found ledger after March?</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">02-ops-log.md:L492</div>
+      <blockquote>[2027-02-02] OPEN QUESTION: who owns the lost-and-found ledger after March?</blockquote></div>
+  </div>
+  <p class="why">The ownership question is opened and never answered anywhere in the archive.</p>
+</article>
+<article class="card">
+  <header><span class="kind">dangling-thread</span>
+    <span class="conf">confidence 0.85</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L537</div>
+      <blockquote>[2027-02-02] COMMITMENT: bimo to publish the tide-table errata -- no follow-up yet.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">02-ops-log.md:L537</div>
+      <blockquote>[2027-02-02] COMMITMENT: bimo to publish the tide-table errata -- no follow-up yet.</blockquote></div>
+  </div>
+  <p class="why">The commitment has no later completion or status update in the archive.</p>
+</article>
+<article class="card">
+  <header><span class="kind">dangling-thread</span>
+    <span class="conf">confidence 0.85</span>
+    <span class="badge ok">verified</span>
+  </header>
+  <div class="pair">
+    <div class="side"><div class="pos">02-ops-log.md:L581</div>
+      <blockquote>[2027-02-02] TODO(gita): verify the spare anchor chain certificate before the regatta.</blockquote></div>
+    <div class="vs">vs</div>
+    <div class="side"><div class="pos">02-ops-log.md:L581</div>
+      <blockquote>[2027-02-02] TODO(gita): verify the spare anchor chain certificate before the regatta.</blockquote></div>
+  </div>
+  <p class="why">The verification task is opened and never closed or updated anywhere in the archive.</p>
+</article>
+</body></html>
