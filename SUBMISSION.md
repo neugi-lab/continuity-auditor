@@ -1,4 +1,4 @@
-# Submission form fields — Contextmaxxing (Grand Prize)
+# Submission form fields, Contextmaxxing (Grand Prize)
 
 Status: prepared, NOT submitted. Fill `<...>` placeholders at submit
 time. All numbers from preserved artefacts in this repo
@@ -14,13 +14,13 @@ time. All numbers from preserved artefacts in this repo
 ## Tagline (one line)
 
 Reads an entire 1,176,021-token archive in one SubQ Savant request and
-finds the contradictions nobody knew to search for — 40/40 planted
+finds the contradictions nobody knew to search for, 40/40 planted
 findings, 0 false positives, every citation verified verbatim.
 
 ## Short description (~50 words)
 
 Continuity failures hide between statements that sit far apart in an
-archive, and nobody knows in advance which pair conflicts — so
+archive, and nobody knows in advance which pair conflicts, so
 retrieval has no query to run. Our auditor sends the whole archive to
 SubQ Savant in one request, gets structured findings with verbatim
 evidence, and verifies every quote and position locally before
@@ -29,7 +29,7 @@ reporting.
 ## Long description
 
 The One-Shot Continuity Auditor ingests a folder of documents into one
-line-numbered corpus and sends it to SubQ Savant in a single request —
+line-numbered corpus and sends it to SubQ Savant in a single request -
 no chunking, no embeddings, no candidate-generation stage. The model
 returns structured JSON findings in four kinds: contradiction,
 superseded-decision (old decision still relied on after replacement),
@@ -88,7 +88,7 @@ context, and all 40 were found.
 ## Usefulness
 
 Multi-agent memory and operation logs, monorepo decision history,
-multi-book continuity, compliance/policy archives — anywhere a stale
+multi-book continuity, compliance/policy archives, anywhere a stale
 decision can hide far from its replacement. Output is an adjudicable
 evidence report (both quotes, exact positions, verification badge),
 not a chat answer.
@@ -96,7 +96,7 @@ not a chat answer.
 ## Limitations (honest)
 
 Synthetic corpora with planted ground truth; real archives are
-messier. Flagship is a single run at temperature 1 — no statistical
+messier. Flagship is a single run at temperature 1, no statistical
 guarantee. Findings need human review; the gate catches invented
 evidence, not wrong interpretation. Degradation at intermediate sizes
 is disclosed in RESULTS.md (raw artefacts for those two sizes are not
