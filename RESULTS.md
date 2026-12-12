@@ -1,9 +1,9 @@
-# Results — every number, labelled
+# Results, every number, labelled
 
 All corpora are synthetic with planted ground truth. "Live" = a real
 SubQ Savant request with preserved artefacts in this repo. "Dry-run" =
 no API call. "Reported" = measured earlier, raw artefacts **not** in
-this package — context only, not verified evidence. Measured
+this package, context only, not verified evidence. Measured
 2026-12-12.
 
 ## Flagship (live, artefacts in `flagship/out/`)
@@ -86,7 +86,7 @@ model score.
 a 307,930-char corpus. One-shot visibility 24/24; chunked regimes
 3/24–16/24; no chunk size up to 16,000 chars (with or without 25%
 overlap) can contain a very-far pair (≥16k chars): 0/6 at every size.
-Structural ceiling only — it measures what a window *can* contain, not
+Structural ceiling only, it measures what a window *can* contain, not
 what a model *does* find. Full table in README.md.
 
 ## What is NOT claimed
