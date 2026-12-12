@@ -9,3 +9,6 @@ __pycache__/
 # secrets / local env -- keys come from the environment, never the repo
 .env
 *.env
+.DS_Store
+*.log
+.venv/
