@@ -1,5 +1,18 @@
 # One-Shot Continuity Auditor
 
+[![CI](https://github.com/neugi-lab/continuity-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/neugi-lab/continuity-auditor/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-black.svg)](https://www.python.org/)
+[![SubQ Savant](https://img.shields.io/badge/SubQ-Savant-black.svg)](https://subq.ai/contextmax)
+[![Long context](https://img.shields.io/badge/long%20context-1%2C176%2C021%20tokens%20%C2%B7%2040%2F40-black.svg)](#)
+
+[![Demo video poster](docs/demo-poster.jpg)](demo.mp4)
+
+**[Watch the demo video](demo.mp4)** · [NeuGI](https://neugi.com) · Built for the [SubQ Contextmaxxing](https://subq.ai/contextmax) contest
+
+> **Requirements:** Python 3.10+, standard library only for the offline demo and tests. No install step. A SubQ API key is needed only for a live run on your own corpus, and it is read from the environment, never stored in this repo.
+
+
 **1,176,021 tokens. One request. 40/40 hidden continuity findings matched,
 0 false positives.**
 
@@ -222,8 +235,6 @@ tools/make_video.py           renders demo.mp4 from repo artefacts
 demo.mp4                      78s demo video (1920x1080, captions burned in)
 RESULTS.md                    every number, labelled live / dry-run / reported
 VERIFICATION.md               commands run to verify this package
-SUBMISSION.md / X-POST.md     contest form fields and post drafts
-VIDEO-SCRIPT.md               shot list + voiceover lines for demo.mp4
 ```
 
 ## Limitations (honest)
@@ -245,3 +256,16 @@ VIDEO-SCRIPT.md               shot list + voiceover lines for demo.mp4
 ## Licence
 
 MIT, see [LICENSE](LICENSE). Copyright (c) 2026 NeuGI contributors.
+
+## Contributing
+
+Issues and pull requests are welcome. Please keep claims reproducible:
+new numbers need a raw artifact or an offline command that regenerates
+them. See [CONTRIBUTING.md](CONTRIBUTING.md) and
+[SECURITY.md](SECURITY.md). Release history is in
+[CHANGELOG.md](CHANGELOG.md).
+
+## Citation
+
+If you use this work, cite the repository:
+`https://github.com/neugi-lab/continuity-auditor` (NeuGI, 2026, MIT).
