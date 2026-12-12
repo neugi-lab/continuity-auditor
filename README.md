@@ -6,7 +6,7 @@
 Feed the whole archive to SubQ Savant in a single request and catch the
 contradictions nobody knew to search for. Built for the Subquadratic
 *Contextmaxxing* contest; the core long-context work is done by
-**SubQ Savant** in one request — no chunking, no embeddings, no RAG,
+**SubQ Savant** in one request, no chunking, no embeddings, no RAG,
 no candidate-generation stage.
 
 > Honest scope up front: every corpus in this repo is synthetic with
@@ -17,13 +17,13 @@ no candidate-generation stage.
 
 ## The problem only long context solves
 
-Continuity auditing over a huge corpus — a multi-book saga, months of
+Continuity auditing over a huge corpus, a multi-book saga, months of
 multi-agent operation logs, a monorepo plus its decision history. The
 failures are contradictions, superseded decisions still stated as
 current, dangling commitments, and timeline breaks.
 
 The two sides of a conflict can sit in opposite halves of the archive,
-and — crucially — **nobody knows in advance which pair to look for**.
+and, crucially, **nobody knows in advance which pair to look for**.
 Query-first retrieval has no natural query for a pair it does not know
 exists. Claim-extraction pipelines can work around this with a separate
 candidate-generation stage; one-shot auditing avoids that stage and lets
@@ -79,7 +79,7 @@ Two prompt details matter:
   contradiction). Adding it took kind accuracy from 8/15 to 30/30
   between the 20k and 140k runs.
 - An explicitly superseded decision with nothing still relying on the
-  old value is healthy history, **not** a finding — the false-positive
+  old value is healthy history, **not** a finding, the false-positive
   trap naive diffing falls into. Every corpus here plants healthy
   supersessions that must not be flagged; the live runs did not flag them.
 
@@ -99,7 +99,7 @@ SUBQ_API_KEY=<your-key> python3 auditor.py path/to/archive --live
 ```
 
 Send only data you are allowed to send; API usage is your own cost.
-Findings need human review — the quote gate catches invented evidence,
+Findings need human review, the quote gate catches invented evidence,
 not wrong interpretation.
 
 ## Flagship: one request over 1,176,021 tokens
@@ -125,7 +125,7 @@ archive, side B in the second half. The whole archive went to Savant
 Tier A = quote and position exact as cited; B = quote verbatim,
 position off (repairable); C = quote not verbatim. The single tier-C
 finding cited the exact position but wrote the wrong agent name in one
-quote (`14-cargo-manifest.md:L283`) — the local gate caught it, which
+quote (`14-cargo-manifest.md:L283`), the local gate caught it, which
 is the point of the gate. We do not report a bare recall number:
 citation honesty is assigned by the gate, not by model confidence.
 
@@ -171,7 +171,7 @@ and 20/40 as cited, the rest position repairs), and at 440,903 prompt
 tokens it matched 32/40 (tier A 28, B 4). Raw artefacts for those two
 sizes are not included in this package; they are reported in
 [RESULTS.md](RESULTS.md) as context, not as verified evidence. The
-flagship result is one run — temperature-1 variance is real, and
+flagship result is one run, temperature-1 variance is real, and
 `--temperature 0` is available for repeatability checks.
 
 ## Why chunking cannot see these pairs (dry-run ceiling)
@@ -204,7 +204,7 @@ Anywhere stale decisions hide far from their replacements: multi-agent
 memory and operation logs, monorepo decision history, multi-book
 continuity, compliance and policy archives, long-running project
 wikis. The output is an evidence report a human can adjudicate in
-minutes — both quotes, exact positions, and a verification badge —
+minutes, both quotes, exact positions, and a verification badge -
 instead of a chat answer you have to trust.
 
 ## Layout
@@ -244,4 +244,4 @@ VIDEO-SCRIPT.md               shot list + voiceover lines for demo.mp4
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 NeuGI contributors.
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 NeuGI contributors.
