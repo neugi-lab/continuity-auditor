@@ -74,6 +74,8 @@ document and sends the entire corpus in **one Savant request** via the
 SubQ API (`https://api.subq.ai/v1/chat/completions`, model configurable,
 default `subq-savant-1.4`), asking for structured JSON findings:
 
+Note: the CLI default is `subq-savant-1.4` (the measured model for the smaller runs); the flagship 1,176,021-token run below used `subq-savant-latest`.
+
 `contradiction | superseded-decision | dangling-thread | timeline-break`
 
 Each finding carries both verbatim quotes, `file:line` positions, an
@@ -132,7 +134,7 @@ archive, side B in the second half. The whole archive went to Savant
 | planted findings matched | **40/40** |
 | kind exact | **40/40** |
 | false positives / missed | **0 / 0** |
-| citation tiers (local gate) | **A 39, B 0, C 1** |
+| citation tiers (local gate) | **A 39, B 0, C 1 (offline rescore; raw run-time scoring A29 B5 C6)** |
 | citations exact at cited line | **74/75** |
 
 Tier A = quote and position exact as cited; B = quote verbatim,
