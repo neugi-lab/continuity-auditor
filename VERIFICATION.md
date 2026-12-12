@@ -1,4 +1,4 @@
-# Verification log — 2026-12-12
+# Verification log, 2026-12-12
 
 Every command below was run against this package (and again from a
 clean copy in a temp directory) before packaging. No live API call was
@@ -81,7 +81,7 @@ $ ffprobe demo.mp4
 codec_name=h264  width=1920  height=1080  r_frame_rate=30/1
 codec_name=aac   (silent track; captions burned in)
 duration=78.000000  size=1276474
-moov atom before mdat (faststart) — verified
+moov atom before mdat (faststart), verified
 ```
 
 Frames at 2s/22s/38s/74s were extracted and visually checked: big
